@@ -1,11 +1,12 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import type { DeskBook } from "@/lib/desk/book";
 import { useT } from "@/components/i18n-provider";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { decryptJson, encryptJson, gistPayload } from "@/lib/backup/crypto";
 import { clearDesk, parseDesk, readDesk, writeDesk } from "@/lib/storage";
 import { useRouter } from "next/navigation";
 
@@ -14,6 +15,7 @@ export function DeskFiles() {
   const router = useRouter();
   const input = useRef<HTMLInputElement>(null);
   return (
+    <div className="flex flex-col items-start gap-3">
     <div className="flex flex-wrap gap-2">
       <Button
         variant="outline"
@@ -63,6 +65,105 @@ export function DeskFiles() {
         {t("desk.clear")}
       </Button>
     </div>
+    <BackupPanel />
+    </div>
+  );
+}
+
+const GIST_ID_KEY = "sathorn.gistId";
+
+function BackupPanel() {
+  const t = useT();
+  const [passphrase, setPassphrase] = useState("");
+  const [token, setToken] = useState("");
+  const [status, setStatus] = useState("");
+  const encInput = useRef<HTMLInputElement>(null);
+  return (
+    <details className="max-w-xl rounded-2xl border border-border bg-card p-4 text-sm">
+      <summary className="cursor-pointer font-medium">{t("desk.backup")}</summary>
+      <p className="mt-2 leading-relaxed text-muted-foreground">{t("desk.backupRisk")}</p>
+      <Label className="mt-3 block">{t("desk.passphrase")}</Label>
+      <Input className="mt-1 h-10" type="password" value={passphrase} onChange={(event) => setPassphrase(event.target.value)} />
+      <div className="mt-3 flex flex-wrap gap-2">
+        <Button
+          variant="outline"
+          className="h-10"
+          onClick={async () => {
+            const record = readDesk();
+            if (!record || passphrase.length < 8) {
+              setStatus(t("desk.passphraseShort"));
+              return;
+            }
+            const file = await encryptJson(JSON.stringify(record), passphrase);
+            const blob = new Blob([file], { type: "application/json" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = "sathorn-desk.enc.json";
+            link.click();
+            URL.revokeObjectURL(url);
+            setStatus(t("desk.encryptedSaved"));
+          }}
+        >
+          {t("desk.exportEncrypted")}
+        </Button>
+        <Button variant="outline" className="h-10" onClick={() => encInput.current?.click()}>
+          {t("desk.importEncrypted")}
+        </Button>
+        <input
+          ref={encInput}
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          onChange={async (event) => {
+            const file = event.target.files?.[0];
+            event.target.value = "";
+            if (!file) return;
+            try {
+              writeDesk(parseDesk(await decryptJson(await file.text(), passphrase)));
+              setStatus(t("desk.encryptedOpened"));
+            } catch {
+              setStatus(t("desk.importError"));
+            }
+          }}
+        />
+      </div>
+      <Label className="mt-4 block">{t("desk.gistToken")}</Label>
+      <Input className="mt-1 h-10" type="password" value={token} autoComplete="off" onChange={(event) => setToken(event.target.value)} />
+      <Button
+        variant="outline"
+        className="mt-3 h-10"
+        onClick={async () => {
+          const record = readDesk();
+          if (!record || passphrase.length < 8 || token.length < 8) {
+            setStatus(t("desk.passphraseShort"));
+            return;
+          }
+          const content = await encryptJson(JSON.stringify(record), passphrase);
+          const existing = window.localStorage.getItem(GIST_ID_KEY) || "";
+          const response = await fetch(existing ? `https://api.github.com/gists/${existing}` : "https://api.github.com/gists", {
+            method: existing ? "PATCH" : "POST",
+            headers: {
+              authorization: `Bearer ${token}`,
+              accept: "application/vnd.github+json",
+              "content-type": "application/json",
+            },
+            body: JSON.stringify(gistPayload(content)),
+          });
+          if (!response.ok) {
+            setStatus(`${response.status}`);
+            return;
+          }
+          const payload = (await response.json()) as { id: string; html_url: string };
+          window.localStorage.setItem(GIST_ID_KEY, payload.id);
+          setToken("");
+          setStatus(payload.html_url);
+        }}
+      >
+        {t("desk.gistSave")}
+      </Button>
+      {status ? <p className="mt-2 break-all text-xs text-muted-foreground">{status}</p> : null}
+    </details>
   );
 }
 

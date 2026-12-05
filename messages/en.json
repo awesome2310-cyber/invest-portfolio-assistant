@@ -152,7 +152,17 @@
     "news": "News",
     "newsEmpty": "No headlines in this tape.",
     "newsSummary": "{count} symbols have a headline. Average tone {tone} on a scale from -1 to 1. Each line names its source and time.",
-    "asOf": "Tape written {when} UTC"
+    "asOf": "Tape written {when} UTC",
+    "backup": "Encrypted backup",
+    "backupRisk": "The file is AES-GCM with a passphrase this desk cannot recover. A private GitHub gist is visible to that GitHub account and to anyone who later holds the token. The token is used once and is not saved. A script on this page could still read it while you type. This is not a bank vault and not a regulated archive.",
+    "passphrase": "Passphrase, at least 8 characters",
+    "passphraseShort": "Need a saved desk and a passphrase of 8 characters.",
+    "exportEncrypted": "Download encrypted",
+    "importEncrypted": "Open encrypted",
+    "encryptedSaved": "Encrypted file downloaded.",
+    "encryptedOpened": "Encrypted desk opened.",
+    "gistToken": "GitHub token with gist scope",
+    "gistSave": "Save a private gist"
   },
   "holding": {
     "back": "Back to the desk",

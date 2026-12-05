@@ -85,6 +85,10 @@ In-app cards still stay on this device. `.github/workflows/alerts.yml` runs on w
 
 The messages cover price moves past 8%, estimated dividend months, quarterly earnings growth past 20%, yield changes of half a point, and a fundamentals file older than 14 days. They are an educational prompt, not a recommendation. `SMTP_URL` in the browser stub is still unused. The Action uses Resend rather than opening an SMTP socket.
 
+## Backup
+
+Download JSON as before, or encrypt it with a passphrase (AES-GCM, PBKDF2-SHA256, 100,000 rounds). The passphrase is not stored. You can also push that ciphertext to a **private** GitHub gist with a token you paste. The token is not saved. A private gist is still visible to the GitHub account and to anyone who obtains the token. This is not a regulated archive.
+
 ## Tests
 
 ```bash
