@@ -15,6 +15,7 @@ export default function AlertsPage() {
         <div>
           <h1 className="font-heading text-4xl">{t("alerts.title")}</h1>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">{t("disclaimer.short")}</p>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{t("alerts.deliveryNote")}</p>
         </div>
         <Link href="/dashboard" className="text-sm text-muted-foreground underline underline-offset-4">
           {t("holding.back")}

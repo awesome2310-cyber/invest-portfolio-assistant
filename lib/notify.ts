@@ -12,10 +12,10 @@ export interface DeliveryResult {
 }
 
 /**
- * Transport stub. In-app always records. Email and LINE stay skipped until
- * SMTP_URL or LINE_CHANNEL_ACCESS_TOKEN is set, and even then this version
- * does not open a socket. A later adapter can become async without changing
- * the message shape.
+ * In the browser, email and LINE stay skipped. The static site cannot send.
+ * .github/workflows/alerts.yml runs scripts/send-alerts.ts. It dry-runs unless
+ * RESEND_API_KEY plus ALERT_EMAIL, or LINE_CHANNEL_ACCESS_TOKEN plus
+ * LINE_USER_ID, are repository secrets. See the README.
  */
 export interface NotificationAdapter {
   channel: DeliveryResult["channel"];

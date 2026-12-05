@@ -71,6 +71,20 @@ Tax sketches on that page follow Revenue Department instructions Por. 161/2566 a
 
 `/risk` shows the chance the Monte Carlo finishes below the slider target, a what-if for contributions, timeline and a one-month crash, the deepest fall of the transaction log and of the suggested book on the stored tape, and a replay of late 2007–2009 and of 2020 using proxy ETFs (SPY or ACWI, THD, EEM, AGG, GLD, VNQ, BIL). Proxies are named on the page. Fund look-through uses top holdings, with the coverage share, and flags a name above 5% or 10%, a sector above 25% or 35%, and the same name reached two ways. Fundamentals (P/E, yield, earnings growth, AUM) are in `public/market/fundamentals.json`, checked 5 Dec 2026, and the weekday job refreshes the listed names. Tracking error was not in those fields. Each suggested line has a short reason and a comparison with the other lines in its sleeve.
 
+## Alerts that leave the browser
+
+In-app cards still stay on this device. `.github/workflows/alerts.yml` runs on weekday evenings and calls `scripts/send-alerts.ts`. With no secrets it prints the messages and stops (a dry run). To send, add repository secrets:
+
+| Secret | Role |
+| --- | --- |
+| `RESEND_API_KEY` | Resend API key |
+| `ALERT_EMAIL` | Where the mail goes |
+| `ALERT_FROM` | Optional. Defaults to `Sathorn <alerts@sathorn.desk>`, which must be a sender Resend allows |
+| `LINE_CHANNEL_ACCESS_TOKEN` | LINE Messaging API channel token |
+| `LINE_USER_ID` | The user to push to |
+
+The messages cover price moves past 8%, estimated dividend months, quarterly earnings growth past 20%, yield changes of half a point, and a fundamentals file older than 14 days. They are an educational prompt, not a recommendation. `SMTP_URL` in the browser stub is still unused. The Action uses Resend rather than opening an SMTP socket.
+
 ## Tests
 
 ```bash

@@ -184,7 +184,8 @@
     "saveSettings": "Update bands",
     "delivery": "Delivery",
     "dismiss": "Dismiss",
-    "reasoning": "Why"
+    "reasoning": "Why",
+    "deliveryNote": "These cards stay in this browser. Email and LINE are sent by the weekday Actions workflow, which dry-runs until you add repository secrets. Resend needs RESEND_API_KEY, ALERT_EMAIL, and optional ALERT_FROM. LINE needs LINE_CHANNEL_ACCESS_TOKEN and LINE_USER_ID. The workflow watches price moves, estimated dividend months, sharp earnings changes, and yield changes. It is not a personal recommendation."
   },
   "method": {
     "title": "How the mix is built",
