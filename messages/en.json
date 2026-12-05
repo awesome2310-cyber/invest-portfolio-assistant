@@ -164,6 +164,18 @@
     "gistToken": "GitHub token with gist scope",
     "gistSave": "Save a private gist"
   },
+  "journal": {
+    "title": "Decision journal",
+    "note": "Write why you bought, sold, or rebalanced, what you expect, and when you will look again. A reminder appears on that date. It is a note to yourself, not a recommendation.",
+    "due": "{count} notes are ready to review.",
+    "review": "Review",
+    "done": "Reviewed",
+    "mark": "Mark reviewed",
+    "add": "Save the note",
+    "symbol": "Symbol, if there is one",
+    "reason": "Why",
+    "expectation": "What you expect to happen"
+  },
   "holding": {
     "back": "Back to the desk",
     "price": "Price history",

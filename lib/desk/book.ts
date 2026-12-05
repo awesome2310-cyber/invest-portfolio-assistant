@@ -11,6 +11,7 @@ import type { MarketSnapshot } from "@/lib/market/snapshot";
 import { closeOn } from "@/lib/market/snapshot";
 import { dispatchNotification } from "@/lib/notify";
 import type { DeliveryResult } from "@/lib/notify";
+import type { JournalEntry } from "@/lib/journal/journal";
 import type { LifePlan } from "@/lib/life/types";
 import type { Ledger } from "@/lib/portfolio/types";
 import { buildIndexedSeries, toPortfolio } from "@/lib/server/valuation";
@@ -36,6 +37,7 @@ export interface DeskRecord {
   ledger?: Ledger;
   /** Goals, debts, emergency cash, provident fund and social security. */
   life?: LifePlan;
+  journal?: JournalEntry[];
 }
 
 export interface BookHolding {

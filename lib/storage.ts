@@ -2,6 +2,7 @@ import { validatePlan } from "@/lib/allocation/engine";
 import type { PlanInput } from "@/lib/allocation/types";
 import { DEMO_PLAN, blankThresholds } from "@/lib/desk/book";
 import type { DeskRecord } from "@/lib/desk/book";
+import { DEMO_JOURNAL, normalizeJournal } from "@/lib/journal/journal";
 import { DEMO_LIFE } from "@/lib/life/demo";
 import { normalizeLife } from "@/lib/life/normalize";
 import { demoLedger } from "@/lib/portfolio/demo-ledger";
@@ -20,6 +21,7 @@ export function demoRecord(): DeskRecord {
     thresholds: blankThresholds(),
     ledger: demoLedger(),
     life: DEMO_LIFE,
+    journal: DEMO_JOURNAL,
   };
 }
 
@@ -66,6 +68,7 @@ export function parseDesk(raw: string): DeskRecord {
     },
     ledger: normalizeLedger(value.ledger),
     life: normalizeLife(value.life),
+    journal: normalizeJournal(value.journal),
   };
 }
 
