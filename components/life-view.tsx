@@ -10,6 +10,9 @@ import { emergencyFund, paydownVsInvest } from "@/lib/life/household";
 import { overallGoals, summarizeGoal } from "@/lib/life/money";
 import { pvdAtRetirement, retirementIncome, ssoContribution, ssoPension } from "@/lib/life/retirement";
 import { buildReport } from "@/lib/portfolio/report";
+import { incomeCalendar } from "@/lib/income/calendar";
+import { CATALOG } from "@/lib/allocation/instruments";
+import fundamentals from "@/public/market/fundamentals.json";
 
 const CASH_SYMBOLS = new Set(["K-CASH", "SGOV"]);
 
@@ -136,7 +139,54 @@ export function LifeView() {
         <p className="text-xs leading-relaxed text-muted-foreground">{t("life.drawNote")}</p>
         <p className="text-xs leading-relaxed text-muted-foreground">{t("life.sources")}</p>
       </section>
+
+      <IncomeSection positions={report?.positions ?? []} w8ben={record.ledger?.accounts.some((account) => account.w8ben) ?? false} />
     </div>
+  );
+}
+
+function IncomeSection({
+  positions,
+  w8ben,
+}: {
+  positions: { symbol: string; marketValue: number; quantity: number }[];
+  w8ben: boolean;
+}) {
+  const t = useT();
+  const yields: Record<string, number> = {};
+  for (const [symbol, item] of Object.entries(fundamentals.items)) {
+    if (item.dividendYield != null && item.dividendYield > 0) yields[symbol] = item.dividendYield;
+  }
+  const calendar = incomeCalendar(
+    positions
+      .filter((row) => row.quantity > 0)
+      .map((row) => ({
+        symbol: row.symbol,
+        marketValue: row.marketValue,
+        listing: CATALOG.find((item) => item.symbol === row.symbol)?.listing ?? "unlisted",
+      })),
+    yields,
+    w8ben,
+  );
+  const names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  return (
+    <section className="space-y-3">
+      <h2 className="font-heading text-2xl">{t("life.incomeTitle")}</h2>
+      <p className="text-sm leading-relaxed text-muted-foreground">{t("life.incomeNote")}</p>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Stat label={t("life.grossYear")} value={formatMoney(calendar.annualGross, "THB")} />
+        <Stat label={t("life.netYear")} value={formatMoney(calendar.annualNet, "THB")} />
+      </div>
+      <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {calendar.months.map((month) => (
+          <li key={month.month} className="rounded-2xl border border-border bg-card p-3 text-sm">
+            <p className="font-medium">{names[month.month - 1]}</p>
+            <p className="tabular-nums text-muted-foreground">{formatMoney(month.net, "THB")}</p>
+            <p className="text-xs text-muted-foreground">{month.lines.map((line) => line.symbol).join(", ") || "—"}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

@@ -427,6 +427,10 @@
     "pvdLump": "Provident fund at the retirement goal's horizon",
     "incomeGap": "Spending still uncovered",
     "drawNote": "The draw is 4% a year of the provident fund plus the retirement pot, turned into a month. It is a planning assumption, not a rule that survives a bad market.",
-    "sources": "Social security checked 5 Dec 2026: wage ceiling 17,500 baht and 5% contribution (875 baht cap) for 2026–2028, from KPMG Tax News Flash 157 (January 2026) and Lorenz & Partners (February 2026). Pension sketch is 20% after 180 months plus 1.5% a year, the formula in that February note. CARE, approved by Cabinet in July 2026, is not modeled."
+    "sources": "Social security checked 5 Dec 2026: wage ceiling 17,500 baht and 5% contribution (875 baht cap) for 2026–2028, from KPMG Tax News Flash 157 (January 2026) and Lorenz & Partners (February 2026). Pension sketch is 20% after 180 months plus 1.5% a year, the formula in that February note. CARE, approved by Cabinet in July 2026, is not modeled.",
+    "incomeTitle": "Income after withholding",
+    "incomeNote": "Each holding's trailing yield is split across a regular set of months: May and September for Thai listings, quarterly for US listings, June and December for unlisted funds. These are not XD dates from the Stock Exchange of Thailand. Yields are the Yahoo figures checked 5 Dec 2026. Thai dividends are shown after 10% withholding. US dividends are shown after 15% when a W-8BEN is on file, and 30% otherwise.",
+    "grossYear": "Year, before tax",
+    "netYear": "Year, after withholding"
   }
 }
