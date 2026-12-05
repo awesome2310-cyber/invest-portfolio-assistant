@@ -148,7 +148,11 @@
     "ledgerTitle": "Transaction log",
     "ledgerNote": "These figures are the buys, sells, dividends and fees stored in this browser, marked at the saved prices. The totals above are the allocation worksheet, which replays a target book. They are not the same sum.",
     "ledgerLink": "Open the portfolio",
-    "ledgerEmpty": "No transactions yet. The portfolio page can take a CSV or a line at a time."
+    "ledgerEmpty": "No transactions yet. The portfolio page can take a CSV or a line at a time.",
+    "news": "News",
+    "newsEmpty": "No headlines in this tape.",
+    "newsSummary": "{count} symbols have a headline. Average tone {tone} on a scale from -1 to 1. Each line names its source and time.",
+    "asOf": "Tape written {when} UTC"
   },
   "holding": {
     "back": "Back to the desk",

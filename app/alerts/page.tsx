@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { AlertCard, DeskFiles, ThresholdForm } from "@/components/desk-actions";
+import { NewsList } from "@/components/news-list";
 import { useDesk } from "@/components/use-desk";
 import { useT } from "@/components/i18n-provider";
 
 export default function AlertsPage() {
   const t = useT();
-  const { phase, book } = useDesk();
+  const { phase, book, snapshot } = useDesk();
   if (phase === "loading") return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
   return (
     <div className="space-y-6">
@@ -27,6 +28,7 @@ export default function AlertsPage() {
       ) : (
         <p className="text-sm text-muted-foreground">{t("alerts.empty")}</p>
       )}
+      {snapshot ? <NewsList news={snapshot.news} generatedAt={snapshot.generatedAt} /> : null}
       <DeskFiles />
     </div>
   );

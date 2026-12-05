@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { PerformanceChart } from "@/components/charts";
 import { AlertCard, DeskFiles } from "@/components/desk-actions";
+import { NewsList } from "@/components/news-list";
 import { useDesk } from "@/components/use-desk";
 import { useT } from "@/components/i18n-provider";
 import { Button } from "@/components/ui/button";
@@ -119,6 +120,8 @@ export function DashboardView() {
             })}
         </ul>
       </section>
+
+      {snapshot ? <NewsList news={snapshot.news} generatedAt={snapshot.generatedAt} /> : null}
 
       <section className="space-y-3">
         <div className="flex items-center justify-between">
