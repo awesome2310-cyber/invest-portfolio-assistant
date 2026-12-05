@@ -3,8 +3,8 @@ const ITERATIONS = 100_000;
 export async function encryptJson(json: string, passphrase: string): Promise<string> {
   const salt = crypto.getRandomValues(new Uint8Array(16));
   const iv = crypto.getRandomValues(new Uint8Array(12));
-  const key = await derive(passphrase, salt);
-  const cipher = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(json));
+  const key = await derive(passphrase, bytes(salt));
+  const cipher = await crypto.subtle.encrypt({ name: "AES-GCM", iv: bytes(iv) }, key, new TextEncoder().encode(json));
   return JSON.stringify({
     v: 1,
     kdf: "PBKDF2-SHA256",
@@ -20,10 +20,12 @@ export async function decryptJson(payload: string, passphrase: string): Promise<
   if (parsed.v !== 1 || !parsed.salt || !parsed.iv || !parsed.ciphertext) {
     throw new Error("This file is not an encrypted Sathorn desk.");
   }
-  const salt = fromB64(parsed.salt);
-  const iv = fromB64(parsed.iv);
-  const key = await derive(passphrase, salt);
-  const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, key, fromB64(parsed.ciphertext));
+  const key = await derive(passphrase, bytes(fromB64(parsed.salt)));
+  const plain = await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv: bytes(fromB64(parsed.iv)) },
+    key,
+    bytes(fromB64(parsed.ciphertext)),
+  );
   return new TextDecoder().decode(plain);
 }
 
@@ -35,7 +37,11 @@ export function gistPayload(content: string) {
   };
 }
 
-async function derive(passphrase: string, salt: Uint8Array): Promise<CryptoKey> {
+function bytes(value: Uint8Array): ArrayBuffer {
+  return value.buffer.slice(value.byteOffset, value.byteOffset + value.byteLength) as ArrayBuffer;
+}
+
+async function derive(passphrase: string, salt: ArrayBuffer): Promise<CryptoKey> {
   const material = await crypto.subtle.importKey("raw", new TextEncoder().encode(passphrase), "PBKDF2", false, ["deriveKey"]);
   return crypto.subtle.deriveKey(
     { name: "PBKDF2", salt, iterations: ITERATIONS, hash: "SHA-256" },

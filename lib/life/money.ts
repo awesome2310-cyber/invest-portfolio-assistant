@@ -30,11 +30,9 @@ export function summarizeGoal(goal: MoneyGoal, paths = 40): GoalSummary {
       {
         timelineYears: goal.timelineYears,
         amount: Math.max(0, goal.alreadySaved),
-        currency: "THB",
         riskScore: goal.riskScore,
         monthlyContribution: Math.max(0, goal.monthlyContribution),
         marketPreference: "balanced",
-        taxWrapper: "none",
       },
       { paths, seed: 19 + goal.timelineYears, goal: goal.target },
     );
