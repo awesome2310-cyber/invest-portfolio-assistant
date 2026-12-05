@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { PriceChart } from "@/components/charts";
+import { useEffect, useState } from "react";
 import { useDesk } from "@/components/use-desk";
+import { assetUrl } from "@/lib/asset";
 import { useT } from "@/components/i18n-provider";
 import { CATALOG } from "@/lib/allocation/instruments";
 import { formatMoney, formatPct, formatRatio, formatUnits } from "@/lib/format";
@@ -12,6 +14,23 @@ export function HoldingView({ id }: { id: string }) {
   const t = useT();
   const { phase, snapshot, book } = useDesk();
   const catalog = CATALOG.find((item) => item.id === id);
+  const [fundamental, setFundamental] = useState<{
+    pe: number | null;
+    dividendYield: number | null;
+    earningsGrowth: number | null;
+    aum: number | null;
+    trackingError: number | null;
+    asOf: string;
+    source: string;
+  } | null>(null);
+  useEffect(() => {
+    if (!catalog) return;
+    const symbol = catalog.symbol;
+    fetch(assetUrl("/market/fundamentals.json"))
+      .then((response) => response.json())
+      .then((data: { items: Record<string, NonNullable<typeof fundamental>> }) => setFundamental(data.items[symbol] ?? null))
+      .catch(() => setFundamental(null));
+  }, [catalog]);
   if (phase === "loading") return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
   if (!catalog || !snapshot) return <p className="text-sm text-muted-foreground">That line is not in the catalog.</p>;
   const holding = book?.holdings.find((item) => item.id === id);
@@ -47,6 +66,19 @@ export function HoldingView({ id }: { id: string }) {
         <PriceChart bars={bars} />
         <p className="text-xs text-muted-foreground">{catalog.priceNote}</p>
       </section>
+      {fundamental ? (
+        <section className="rounded-2xl border border-border bg-card p-4 text-sm">
+          <h2 className="font-heading text-2xl">{t("holding.fundamentals")}</h2>
+          <p className="mt-2 text-muted-foreground">
+            {fundamental.pe != null ? `${t("holding.pe")} ${fundamental.pe.toFixed(1)} · ` : ""}
+            {fundamental.dividendYield != null ? `${t("holding.yield")} ${formatPct(fundamental.dividendYield, 2)} · ` : ""}
+            {fundamental.earningsGrowth != null ? `${t("holding.earnings")} ${formatPct(fundamental.earningsGrowth, 1)} · ` : ""}
+            {fundamental.aum != null ? `${t("holding.aum")} ${(fundamental.aum / 1e9).toFixed(1)}B · ` : ""}
+            {t("holding.tracking")}: {fundamental.trackingError == null ? t("holding.trackingMissing") : formatPct(fundamental.trackingError, 2)}
+          </p>
+          <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{t("holding.asOf", { date: fundamental.asOf })} · {fundamental.source}</p>
+        </section>
+      ) : null}
       <section className="rounded-2xl border border-border bg-card p-4">
         <h2 className="font-heading text-2xl">{t("holding.sentiment")}</h2>
         <div className="relative mt-6 h-2 rounded-full bg-muted">

@@ -9,6 +9,10 @@ export interface ProjectionOptions {
   seed?: number;
   vols?: Partial<Record<AssetClass, number>>;
   returns?: Partial<Record<AssetClass, number>>;
+  /** Terminal wealth the plan is aiming at. Misses are paths that finish below it. */
+  goal?: number;
+  /** A one-month drop added to every path. Month 1 is the first month. */
+  shock?: { month: number; extra: Partial<Record<AssetClass, number>> };
 }
 
 /**
@@ -81,6 +85,11 @@ export function projectPortfolio(
         const shock = Math.max(-0.85, monthlyMean + monthlyVol * correlated);
         portfolioMonth += weights[i] * shock;
       }
+      if (options.shock?.month === month) {
+        ASSET_CLASSES.forEach((key, index) => {
+          portfolioMonth += weights[index] * (options.shock?.extra[key] ?? 0);
+        });
+      }
       const next = wealth[path] * (1 + portfolioMonth) + contribution;
       wealth[path] = next > 0 ? next : 0;
       if (wealth[path] > peak[path]) peak[path] = wealth[path];
@@ -101,6 +110,13 @@ export function projectPortfolio(
 
   const drawdowns = Array.from(maxDrawdown).sort((a, b) => a - b);
   const last = points[points.length - 1];
+  const goal = options.goal;
+  let goalMiss: number | null = null;
+  if (goal != null && Number.isFinite(goal)) {
+    let missed = 0;
+    for (let path = 0; path < paths; path += 1) if (wealth[path] < goal) missed += 1;
+    goalMiss = missed / paths;
+  }
   return {
     points,
     medianMaxDrawdown: quantile(drawdowns, 0.5),
@@ -108,5 +124,7 @@ export function projectPortfolio(
     terminal: { p10: last.p10, p50: last.p50, p90: last.p90 },
     paths,
     rebalancedMonthly: true,
+    goal: goal ?? null,
+    goalMiss,
   };
 }

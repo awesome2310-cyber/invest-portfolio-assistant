@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { DEFAULT_FX_USDTHB } from "@/lib/allocation/assumptions";
-import { buildAllocation } from "@/lib/allocation/engine";
+import { buildAllocation, targetReturnFor } from "@/lib/allocation/engine";
 import { REFERENCE_PRICES, buildInstruments } from "@/lib/allocation/instruments";
 import { projectPortfolio } from "@/lib/allocation/montecarlo";
 import type { Currency, MarketPreference, PlanInput, Projection, TaxWrapper } from "@/lib/allocation/types";
@@ -24,6 +24,8 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Slider } from "@/components/ui/slider";
 import { formatMoney, formatPct, formatRatio, formatUnits } from "@/lib/format";
+import { goalValue } from "@/lib/risk/goal";
+import { compare, whyThisPick } from "@/lib/risk/rationale";
 
 export function PlanStudio() {
   const t = useT();
@@ -87,7 +89,12 @@ export function PlanStudio() {
 
   useEffect(() => {
     const handle = setTimeout(() => {
-      setProjection(projectPortfolio(input, { paths: 280 }));
+      setProjection(
+        projectPortfolio(input, {
+          paths: 280,
+          goal: goalValue(input.amount, input.monthlyContribution, targetReturnFor(input.riskScore), input.timelineYears),
+        }),
+      );
     }, 140);
     return () => clearTimeout(handle);
   }, [input]);
@@ -246,6 +253,12 @@ export function PlanStudio() {
         />
       </section>
 
+      {projection?.goalMiss != null && projection.goal != null ? (
+        <p className="rounded-2xl border border-border bg-accent/50 px-4 py-3 text-sm leading-relaxed">
+          {t("plan.goalMiss", { chance: formatPct(projection.goalMiss, 0), goal: formatMoney(projection.goal, currency) })}
+        </p>
+      ) : null}
+
       {warnings.length ? (
         <ul className="space-y-2 rounded-2xl border border-border bg-accent/40 p-4 text-sm leading-relaxed">
           {warnings.map((warning) => (
@@ -327,6 +340,7 @@ export function PlanStudio() {
                           <p className="text-sm text-muted-foreground">{line.unitNote}</p>
                           <p className="text-sm text-muted-foreground">{line.expenseNote}</p>
                           <p className="text-sm text-muted-foreground">{line.priceNote}</p>
+                          <PickNote id={line.id} role={line.role} assetClass={line.assetClass} listing={line.listing} symbol={line.symbol} />
                           <div className="space-y-3">
                             {line.access.map((note) => (
                               <div key={note.channel}>
@@ -355,6 +369,47 @@ export function PlanStudio() {
         <Button className="mt-3 h-11 px-5" onClick={save} disabled={saving || !(amount > 0)}>
           {saving ? t("plan.saving") : t("plan.save")}
         </Button>
+      </div>
+    </div>
+  );
+}
+
+function PickNote(line: { id: string; role: "core" | "satellite" | "residual"; assetClass: string; listing: string; symbol: string }) {
+  const t = useT();
+  const pick = whyThisPick(line as Parameters<typeof whyThisPick>[0]);
+  const rows = [compare(line.id), ...pick.alternatives];
+  return (
+    <div className="space-y-2 text-sm leading-relaxed">
+      <p className="font-medium">{t("risk.why")}</p>
+      {pick.because.map((reason) => (
+        <p key={reason} className="text-muted-foreground">{reason}</p>
+      ))}
+      <p className="text-xs text-muted-foreground">{t("risk.whyNote")}</p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left text-xs">
+          <thead>
+            <tr className="text-muted-foreground">
+              <th className="py-1 pr-3">{t("portfolio.symbol")}</th>
+              <th className="py-1 pr-3">{t("risk.cost")}</th>
+              <th className="py-1 pr-3">{t("risk.hedge")}</th>
+              <th className="py-1 pr-3">{t("risk.access")}</th>
+              <th className="py-1 pr-3">{t("risk.liquidity")}</th>
+              <th className="py-1">{t("risk.tracking")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => (
+              <tr key={row.id} className="align-top">
+                <td className="py-1 pr-3">{row.symbol}</td>
+                <td className="py-1 pr-3">{formatRatio(row.expenseRatio)}</td>
+                <td className="py-1 pr-3">{row.hedge}</td>
+                <td className="py-1 pr-3">{row.access}</td>
+                <td className="py-1 pr-3">{row.liquidity}</td>
+                <td className="py-1">{row.tracking}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </div>
   );

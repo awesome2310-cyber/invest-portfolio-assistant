@@ -55,6 +55,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     { href: "/plan", label: t("nav.plan") },
     { href: "/dashboard", label: t("nav.desk") },
     { href: "/portfolio", label: t("nav.portfolio") },
+    { href: "/risk", label: t("nav.risk") },
     { href: "/alerts", label: t("nav.alerts") },
   ];
   return (
@@ -94,7 +95,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </div>
       </footer>
       <nav className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 backdrop-blur md:hidden">
-        <ul className="grid grid-cols-4">
+        <ul className="grid grid-cols-5">
           {links.map((link) => (
             <li key={link.href}>
               <Link

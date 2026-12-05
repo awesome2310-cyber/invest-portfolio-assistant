@@ -67,6 +67,10 @@ Costs use the cited expense ratios, the loads on the factsheets, the commission 
 
 Tax sketches on that page follow Revenue Department instructions Por. 161/2566 and Por. 162/2566 for foreign income brought into Thailand, 10% Thai dividend withholding, 15% US dividend withholding with a W-8BEN and 30% without, the ThaiESG / RMF / SSF caps, and the US estate-tax filing threshold of 60,000 dollars for a nonresident who is not a US citizen. Sources and the date checked (5 December 2026) are on the page. A 2025 draft that would exempt foreign income remitted within two tax years is not applied. None of this is a filing position.
 
+## Risk and decisions
+
+`/risk` shows the chance the Monte Carlo finishes below the slider target, a what-if for contributions, timeline and a one-month crash, the deepest fall of the transaction log and of the suggested book on the stored tape, and a replay of late 2007–2009 and of 2020 using proxy ETFs (SPY or ACWI, THD, EEM, AGG, GLD, VNQ, BIL). Proxies are named on the page. Fund look-through uses top holdings, with the coverage share, and flags a name above 5% or 10%, a sector above 25% or 35%, and the same name reached two ways. Fundamentals (P/E, yield, earnings growth, AUM) are in `public/market/fundamentals.json`, checked 5 Dec 2026, and the weekday job refreshes the listed names. Tracking error was not in those fields. Each suggested line has a short reason and a comparison with the other lines in its sleeve.
+
 ## Tests
 
 ```bash

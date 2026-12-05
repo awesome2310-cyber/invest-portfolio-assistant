@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/market/snapshot.json
+          git add public/market/snapshot.json public/market/fundamentals.json public/market/lookthrough.json
           if git diff --staged --quiet; then
             echo "No market changes"
           else

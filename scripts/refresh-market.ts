@@ -7,6 +7,7 @@ import { projectFromProxy } from "../lib/market/series.ts";
 import { buildFallbackSnapshot } from "../lib/market/snapshot.ts";
 import type { MarketSnapshot } from "../lib/market/snapshot.ts";
 import { fetchYahooDaily } from "../lib/market/yahoo.ts";
+import { refreshReference } from "./refresh-reference.ts";
 
 const target = path.join(process.cwd(), "public", "market", "snapshot.json");
 
@@ -107,10 +108,12 @@ async function main() {
   if (hits === 0 && !previous) {
     write(fallback);
     console.log("Yahoo returned nothing. Wrote the bundled tape.");
+    await refreshReference();
     return;
   }
   write(base);
   console.log(`Updated snapshot from ${hits}/${fetched.length} Yahoo symbols.`);
+  await refreshReference();
 }
 
 function write(snapshot: MarketSnapshot) {

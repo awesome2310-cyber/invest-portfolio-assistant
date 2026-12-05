@@ -40,6 +40,8 @@ export function buildPlan(input: PlanInput, options: BuildPlanOptions = {}): Pla
           terminal: { p10: input.amount, p50: input.amount, p90: input.amount },
           paths: 0,
           rebalancedMonthly: true,
+          goal: null,
+          goalMiss: null,
         }
       : projectPortfolio(input, {
           paths: options.paths,

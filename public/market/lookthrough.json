@@ -1,0 +1,714 @@
+{
+  "checked": "2026-12-05",
+  "funds": {
+    "VOO": {
+      "source": "Yahoo Finance holdings page for VOO, checked 5 Dec 2026.",
+      "coverage": 0.372772,
+      "holdings": [
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "weight": 0.076999
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "weight": 0.075816
+        },
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corp",
+          "weight": 0.05933
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon.com Inc",
+          "weight": 0.036117
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc Class A",
+          "weight": 0.025173
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "weight": 0.02375
+        },
+        {
+          "symbol": "META",
+          "name": "Meta Platforms Inc Class A",
+          "weight": 0.020761
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet Inc Class C",
+          "weight": 0.020211
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "weight": 0.017365
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla Inc",
+          "weight": 0.01725
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.018
+        },
+        {
+          "sector": "consumer_cyclical",
+          "weight": 0.092
+        },
+        {
+          "sector": "basic_materials",
+          "weight": 0.0159
+        },
+        {
+          "sector": "consumer_defensive",
+          "weight": 0.0488
+        },
+        {
+          "sector": "technology",
+          "weight": 0.3825
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.0842
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.1199
+        },
+        {
+          "sector": "utilities",
+          "weight": 0.0209
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.0761
+        },
+        {
+          "sector": "energy",
+          "weight": 0.0391
+        },
+        {
+          "sector": "healthcare",
+          "weight": 0.1026
+        }
+      ],
+      "proxy": false
+    },
+    "VXUS": {
+      "source": "Yahoo Finance holdings page for VXUS, checked 5 Dec 2026.",
+      "coverage": 0.128085,
+      "holdings": [
+        {
+          "symbol": "2330.TW",
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "weight": 0.040243
+        },
+        {
+          "symbol": "005930.KQ",
+          "name": "Samsung Electronics Co Ltd",
+          "weight": 0.017501
+        },
+        {
+          "symbol": "ASML.AS",
+          "name": "ASML Holding NV",
+          "weight": 0.014068
+        },
+        {
+          "symbol": "000660.KQ",
+          "name": "SK hynix Inc",
+          "weight": 0.013531
+        },
+        {
+          "symbol": "ROP.SW",
+          "name": "Roche Holding AG Ordinary Shares new",
+          "weight": 0.007966
+        },
+        {
+          "symbol": "SHEL.L",
+          "name": "Shell PLC",
+          "weight": 0.007323
+        },
+        {
+          "symbol": "0700.HK",
+          "name": "Tencent Holdings Ltd",
+          "weight": 0.007086
+        },
+        {
+          "symbol": "NOVN.SW",
+          "name": "Novartis AG Registered Shares",
+          "weight": 0.006973
+        },
+        {
+          "symbol": "HSBA.L",
+          "name": "HSBC Holdings PLC",
+          "weight": 0.006801
+        },
+        {
+          "symbol": "RY",
+          "name": "Royal Bank of Canada",
+          "weight": 0.006593
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.0238
+        },
+        {
+          "sector": "consumer_cyclical",
+          "weight": 0.0786
+        },
+        {
+          "sector": "basic_materials",
+          "weight": 0.0692
+        },
+        {
+          "sector": "consumer_defensive",
+          "weight": 0.0512
+        },
+        {
+          "sector": "technology",
+          "weight": 0.1935
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.0432
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.2332
+        },
+        {
+          "sector": "utilities",
+          "weight": 0.0303
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.148
+        },
+        {
+          "sector": "energy",
+          "weight": 0.0533
+        },
+        {
+          "sector": "healthcare",
+          "weight": 0.0756
+        }
+      ],
+      "proxy": false
+    },
+    "VWO": {
+      "source": "Yahoo Finance holdings page for VWO, checked 5 Dec 2026.",
+      "coverage": 0.263024,
+      "holdings": [
+        {
+          "symbol": "2330.TW",
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "weight": 0.153261
+        },
+        {
+          "symbol": "0700.HK",
+          "name": "Tencent Holdings Ltd",
+          "weight": 0.027
+        },
+        {
+          "symbol": "9988.HK",
+          "name": "Alibaba Group Holding Ltd Ordinary Shares",
+          "weight": 0.020524
+        },
+        {
+          "symbol": "2454.TW",
+          "name": "MediaTek Inc",
+          "weight": 0.015271
+        },
+        {
+          "symbol": "00939",
+          "name": "China Construction Bank Corp Class H",
+          "weight": 0.010207
+        },
+        {
+          "symbol": "2317.TW",
+          "name": "Hon Hai Precision Industry Co Ltd",
+          "weight": 0.008
+        },
+        {
+          "symbol": "HDFCBANK.NS",
+          "name": "HDFC Bank Ltd",
+          "weight": 0.007391
+        },
+        {
+          "symbol": "RELIANCE.NS",
+          "name": "Reliance Industries Ltd",
+          "weight": 0.007298
+        },
+        {
+          "symbol": "01398",
+          "name": "Industrial And Commercial Bank Of China Ltd Class H",
+          "weight": 0.007145
+        },
+        {
+          "symbol": "ICICIBANK.NS",
+          "name": "ICICI Bank Ltd",
+          "weight": 0.006927
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.0222
+        },
+        {
+          "sector": "consumer_cyclical",
+          "weight": 0.0954
+        },
+        {
+          "sector": "basic_materials",
+          "weight": 0.069
+        },
+        {
+          "sector": "consumer_defensive",
+          "weight": 0.0344
+        },
+        {
+          "sector": "technology",
+          "weight": 0.3236
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.0652
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.2047
+        },
+        {
+          "sector": "utilities",
+          "weight": 0.0267
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.0736
+        },
+        {
+          "sector": "energy",
+          "weight": 0.0438
+        },
+        {
+          "sector": "healthcare",
+          "weight": 0.0413
+        }
+      ],
+      "proxy": false
+    },
+    "BND": {
+      "source": "Yahoo Finance holdings page for BND, checked 5 Dec 2026.",
+      "coverage": 0,
+      "holdings": [],
+      "sectors": [],
+      "proxy": false
+    },
+    "VNQ": {
+      "source": "Yahoo Finance holdings page for VNQ, checked 5 Dec 2026.",
+      "coverage": 0.55865,
+      "holdings": [
+        {
+          "symbol": "VRTPX",
+          "name": "Vanguard Real Estate II Index",
+          "weight": 0.145605
+        },
+        {
+          "symbol": "WELL",
+          "name": "Welltower Inc",
+          "weight": 0.089161
+        },
+        {
+          "symbol": "PLD",
+          "name": "Prologis Inc",
+          "weight": 0.064875
+        },
+        {
+          "symbol": "EQIX",
+          "name": "Equinix Inc",
+          "weight": 0.054357
+        },
+        {
+          "symbol": "AMT",
+          "name": "American Tower Corp",
+          "weight": 0.047566
+        },
+        {
+          "symbol": "SPG",
+          "name": "Simon Property Group Inc",
+          "weight": 0.038392
+        },
+        {
+          "symbol": "DLR",
+          "name": "Digital Realty Trust Inc",
+          "weight": 0.036349
+        },
+        {
+          "symbol": "PSA",
+          "name": "Public Storage",
+          "weight": 0.029613
+        },
+        {
+          "symbol": "O",
+          "name": "Realty Income Corp",
+          "weight": 0.028643
+        },
+        {
+          "symbol": "VMRK",
+          "name": "Vivmark Residential",
+          "weight": 0.024089
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.9945
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.0038
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.0002
+        },
+        {
+          "sector": "energy",
+          "weight": 0.0015
+        }
+      ],
+      "proxy": false
+    },
+    "IAU": {
+      "source": "Yahoo Finance holdings page for IAU, checked 5 Dec 2026.",
+      "coverage": 0,
+      "holdings": [],
+      "sectors": [],
+      "proxy": false
+    },
+    "SGOV": {
+      "source": "Yahoo Finance holdings page for SGOV, checked 5 Dec 2026.",
+      "coverage": 0,
+      "holdings": [],
+      "sectors": [],
+      "proxy": false
+    },
+    "TDEX.BK": {
+      "source": "Yahoo Finance holdings page for TDEX.BK, checked 5 Dec 2026.",
+      "coverage": 0.594054,
+      "holdings": [
+        {
+          "symbol": "DELTA.BK",
+          "name": "Delta Electronics (Thailand) PCL",
+          "weight": 0.102551
+        },
+        {
+          "symbol": "PTT.BK",
+          "name": "Ptt PCL",
+          "weight": 0.087309
+        },
+        {
+          "symbol": "ADVANC.BK",
+          "name": "Advanced Info Service PCL",
+          "weight": 0.076259
+        },
+        {
+          "symbol": "GULF.BK",
+          "name": "Gulf Development PCL Ordinary Shares",
+          "weight": 0.066351
+        },
+        {
+          "symbol": "AOT.BK",
+          "name": "Airports Of Thailand PLC",
+          "weight": 0.063986
+        },
+        {
+          "symbol": "PTTEP.BK",
+          "name": "PTT Exploration & Production PCL",
+          "weight": 0.043278
+        },
+        {
+          "symbol": "KTB.BK",
+          "name": "Krung Thai Bank PCL",
+          "weight": 0.042928
+        },
+        {
+          "symbol": "KBANK.BK",
+          "name": "Kasikornbank Public Co Ltd",
+          "weight": 0.040834
+        },
+        {
+          "symbol": "SCB.BK",
+          "name": "SCB X PCL",
+          "weight": 0.037684
+        },
+        {
+          "symbol": "TRUE.BK",
+          "name": "True Corp PCL",
+          "weight": 0.032874
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.0296
+        },
+        {
+          "sector": "consumer_cyclical",
+          "weight": 0.0507
+        },
+        {
+          "sector": "basic_materials",
+          "weight": 0.0279
+        },
+        {
+          "sector": "consumer_defensive",
+          "weight": 0.0541
+        },
+        {
+          "sector": "technology",
+          "weight": 0.0071
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.1105
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.2174
+        },
+        {
+          "sector": "utilities",
+          "weight": 0.0883
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.2156
+        },
+        {
+          "sector": "energy",
+          "weight": 0.1643
+        },
+        {
+          "sector": "healthcare",
+          "weight": 0.0345
+        }
+      ],
+      "proxy": false
+    },
+    "K-US500X-A(A)": {
+      "source": "K-US500X-A(A) feeds iShares Core S&P 500. Holdings shown are VOO's top names, a same-index proxy checked 5 Dec 2026. The feeder's cash and hedge differ.",
+      "coverage": 0.372772,
+      "holdings": [
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "weight": 0.076999
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "weight": 0.075816
+        },
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corp",
+          "weight": 0.05933
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon.com Inc",
+          "weight": 0.036117
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc Class A",
+          "weight": 0.025173
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom Inc",
+          "weight": 0.02375
+        },
+        {
+          "symbol": "META",
+          "name": "Meta Platforms Inc Class A",
+          "weight": 0.020761
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet Inc Class C",
+          "weight": 0.020211
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "weight": 0.017365
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla Inc",
+          "weight": 0.01725
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "realestate",
+          "weight": 0.018
+        },
+        {
+          "sector": "consumer_cyclical",
+          "weight": 0.092
+        },
+        {
+          "sector": "basic_materials",
+          "weight": 0.0159
+        },
+        {
+          "sector": "consumer_defensive",
+          "weight": 0.0488
+        },
+        {
+          "sector": "technology",
+          "weight": 0.3825
+        },
+        {
+          "sector": "communication_services",
+          "weight": 0.0842
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.1199
+        },
+        {
+          "sector": "utilities",
+          "weight": 0.0209
+        },
+        {
+          "sector": "industrials",
+          "weight": 0.0761
+        },
+        {
+          "sector": "energy",
+          "weight": 0.0391
+        },
+        {
+          "sector": "healthcare",
+          "weight": 0.1026
+        }
+      ],
+      "proxy": true
+    },
+    "K-FIXED-A": {
+      "source": "KAsset factsheet for K-FIXED-A, issuer mix, data as of 30 Oct 2026.",
+      "coverage": 0.9649,
+      "holdings": [
+        {
+          "symbol": "BOT",
+          "name": "Bank of Thailand",
+          "weight": 0.7987
+        },
+        {
+          "symbol": "SCB",
+          "name": "Siam Commercial Bank",
+          "weight": 0.0572
+        },
+        {
+          "symbol": "GHB",
+          "name": "Government Housing Bank",
+          "weight": 0.0563
+        },
+        {
+          "symbol": "GSB",
+          "name": "Government Savings Bank",
+          "weight": 0.0419
+        },
+        {
+          "symbol": "MOF",
+          "name": "Ministry of Finance",
+          "weight": 0.0108
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "thai_government",
+          "weight": 0.9076
+        },
+        {
+          "sector": "financial_services",
+          "weight": 0.0572
+        }
+      ],
+      "proxy": false
+    },
+    "K-CASH": {
+      "source": "KAsset factsheet for K-CASH-A, data as of 30 Oct 2026.",
+      "coverage": 0.9649,
+      "holdings": [
+        {
+          "symbol": "BOT",
+          "name": "Bank of Thailand",
+          "weight": 0.7987
+        },
+        {
+          "symbol": "SCB",
+          "name": "Siam Commercial Bank",
+          "weight": 0.0572
+        },
+        {
+          "symbol": "GHB",
+          "name": "Government Housing Bank",
+          "weight": 0.0563
+        },
+        {
+          "symbol": "GSB",
+          "name": "Government Savings Bank",
+          "weight": 0.0419
+        },
+        {
+          "symbol": "MOF",
+          "name": "Ministry of Finance",
+          "weight": 0.0108
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "thai_government",
+          "weight": 0.9649
+        }
+      ],
+      "proxy": false
+    },
+    "K-GOLD-A(A)": {
+      "source": "KAsset factsheet for K-GOLD-A(A), data as of 30 Oct 2026. Feeder into a gold trust.",
+      "coverage": 1,
+      "holdings": [
+        {
+          "symbol": "GOLD",
+          "name": "Gold bullion",
+          "weight": 1
+        }
+      ],
+      "sectors": [
+        {
+          "sector": "gold",
+          "weight": 1
+        }
+      ],
+      "proxy": false
+    }
+  }
+}

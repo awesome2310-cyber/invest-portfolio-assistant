@@ -1,0 +1,165 @@
+{
+  "checked": "2026-12-05",
+  "items": {
+    "VOO": {
+      "kind": "fund",
+      "pe": 22.613188,
+      "dividendYield": 0.011,
+      "earningsGrowth": null,
+      "aum": 1747171147776.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for VOO, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "VXUS": {
+      "kind": "fund",
+      "pe": 14.813638,
+      "dividendYield": 0.0248,
+      "earningsGrowth": null,
+      "aum": 628707950592.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for VXUS, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "VWO": {
+      "kind": "fund",
+      "pe": 13.51912,
+      "dividendYield": 0.0221,
+      "earningsGrowth": null,
+      "aum": 153572081664.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for VWO, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "BND": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": 0.0414,
+      "earningsGrowth": null,
+      "aum": 400477356032.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for BND, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "VNQ": {
+      "kind": "fund",
+      "pe": 30.415634,
+      "dividendYield": 0.0358,
+      "earningsGrowth": null,
+      "aum": 70203211776.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for VNQ, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "IAU": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": 0.0,
+      "earningsGrowth": null,
+      "aum": 53899235328.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for IAU, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "SGOV": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": 0.036199998,
+      "earningsGrowth": null,
+      "aum": 121451388928.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for SGOV, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "TDEX.BK": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": 0.0291,
+      "earningsGrowth": null,
+      "aum": 3931815168.0,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for TDEX.BK, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "PTT.BK": {
+      "kind": "stock",
+      "pe": 7.534517,
+      "dividendYield": 0.0731,
+      "earningsGrowth": 1.05,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for PTT.BK, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "ADVANC.BK": {
+      "kind": "stock",
+      "pe": 18.067686,
+      "dividendYield": 0.052199997,
+      "earningsGrowth": 0.122,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for ADVANC.BK, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "AOT.BK": {
+      "kind": "stock",
+      "pe": 41.417908,
+      "dividendYield": 0.0145000005,
+      "earningsGrowth": 0.164,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-12-05",
+      "source": "Yahoo Finance quote page for AOT.BK, checked 5 Dec 2026. Tracking error was not in the fields returned."
+    },
+    "K-US500X-A(A)": {
+      "kind": "fund",
+      "pe": 22.613188,
+      "dividendYield": null,
+      "earningsGrowth": null,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-10-30",
+      "source": "KAsset factsheet for K-US500X-A(A) as of 30 Oct 2026 for fees and hedge. P/E is the VOO figure checked 5 Dec 2026, a same-index proxy. AUM and tracking error were not in the fields read."
+    },
+    "K-FIXED-A": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": null,
+      "earningsGrowth": null,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-10-30",
+      "source": "KAsset factsheet for K-FIXED-A as of 30 Oct 2026. No equity P/E. AUM and tracking error were not on the page read."
+    },
+    "K-GOLD-A(A)": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": null,
+      "earningsGrowth": null,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-10-30",
+      "source": "KAsset factsheet for K-GOLD-A(A) as of 30 Oct 2026. AUM and tracking error were not on the page read."
+    },
+    "K-CASH": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": null,
+      "earningsGrowth": null,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-10-30",
+      "source": "KAsset factsheet for K-CASH-A as of 30 Oct 2026."
+    },
+    "SCBTP(ThaiESGA)": {
+      "kind": "fund",
+      "pe": null,
+      "dividendYield": null,
+      "earningsGrowth": null,
+      "aum": null,
+      "trackingError": null,
+      "asOf": "2026-09-30",
+      "source": "SCBAM summary prospectus for SCBTP(ThaiESG) as of 30 Sep 2026. Top holdings were not in that summary."
+    }
+  }
+}

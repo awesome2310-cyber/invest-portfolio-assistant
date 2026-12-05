@@ -70,6 +70,10 @@ export interface Projection {
   terminal: { p10: number; p50: number; p90: number };
   paths: number;
   rebalancedMonthly: boolean;
+  /** Future value of the contributions at the target return. Null when the run did not set a goal. */
+  goal: number | null;
+  /** Share of paths that finish below the goal. */
+  goalMiss: number | null;
 }
 
 export interface AccessNote {
