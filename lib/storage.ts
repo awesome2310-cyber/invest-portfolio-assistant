@@ -2,6 +2,8 @@ import { validatePlan } from "@/lib/allocation/engine";
 import type { PlanInput } from "@/lib/allocation/types";
 import { DEMO_PLAN, blankThresholds } from "@/lib/desk/book";
 import type { DeskRecord } from "@/lib/desk/book";
+import { demoLedger } from "@/lib/portfolio/demo-ledger";
+import { normalizeLedger } from "@/lib/portfolio/ledger";
 
 export const DESK_KEY = "sathorn.desk";
 const LOCALE_KEY = "sathorn.locale";
@@ -14,6 +16,7 @@ export function demoRecord(): DeskRecord {
     savedAt: new Date().toISOString(),
     dismissed: [],
     thresholds: blankThresholds(),
+    ledger: demoLedger(),
   };
 }
 
@@ -30,11 +33,13 @@ export function readDesk(): DeskRecord | null {
 
 export function writeDesk(record: DeskRecord) {
   window.localStorage.setItem(DESK_KEY, JSON.stringify(record));
+  mirrorDesk(record);
   window.dispatchEvent(new Event("sathorn-desk"));
 }
 
 export function clearDesk() {
   window.localStorage.removeItem(DESK_KEY);
+  void deleteDeskFromIdb();
   window.dispatchEvent(new Event("sathorn-desk"));
 }
 
@@ -56,7 +61,75 @@ export function parseDesk(raw: string): DeskRecord {
       driftPp: numberOr(value.thresholds?.driftPp, 0.05),
       sentimentDelta: numberOr(value.thresholds?.sentimentDelta, 0.35),
     },
+    ledger: normalizeLedger(value.ledger),
   };
+}
+
+const IDB_NAME = "sathorn";
+const IDB_STORE = "desk";
+
+export function readDeskFromIdb(): Promise<DeskRecord | null> {
+  if (typeof indexedDB === "undefined") return Promise.resolve(null);
+  return new Promise((resolve) => {
+    const request = indexedDB.open(IDB_NAME, 1);
+    request.onupgradeneeded = () => {
+      if (!request.result.objectStoreNames.contains(IDB_STORE)) request.result.createObjectStore(IDB_STORE);
+    };
+    request.onerror = () => resolve(null);
+    request.onsuccess = () => {
+      const db = request.result;
+      const get = db.transaction(IDB_STORE, "readonly").objectStore(IDB_STORE).get("current");
+      get.onsuccess = () => {
+        db.close();
+        if (!get.result) return resolve(null);
+        try {
+          resolve(parseDesk(JSON.stringify(get.result)));
+        } catch {
+          resolve(null);
+        }
+      };
+      get.onerror = () => {
+        db.close();
+        resolve(null);
+      };
+    };
+  });
+}
+
+function mirrorDesk(record: DeskRecord) {
+  if (typeof indexedDB === "undefined") return;
+  const request = indexedDB.open(IDB_NAME, 1);
+  request.onupgradeneeded = () => {
+    if (!request.result.objectStoreNames.contains(IDB_STORE)) request.result.createObjectStore(IDB_STORE);
+  };
+  request.onsuccess = () => {
+    const db = request.result;
+    const tx = db.transaction(IDB_STORE, "readwrite");
+    tx.objectStore(IDB_STORE).put(record, "current");
+    tx.oncomplete = () => db.close();
+  };
+}
+
+function deleteDeskFromIdb() {
+  if (typeof indexedDB === "undefined") return Promise.resolve();
+  return new Promise<void>((resolve) => {
+    const request = indexedDB.open(IDB_NAME, 1);
+    request.onerror = () => resolve();
+    request.onsuccess = () => {
+      const db = request.result;
+      if (!db.objectStoreNames.contains(IDB_STORE)) {
+        db.close();
+        resolve();
+        return;
+      }
+      const tx = db.transaction(IDB_STORE, "readwrite");
+      tx.objectStore(IDB_STORE).delete("current");
+      tx.oncomplete = () => {
+        db.close();
+        resolve();
+      };
+    };
+  });
 }
 
 function numberOr(value: unknown, fallback: number): number {

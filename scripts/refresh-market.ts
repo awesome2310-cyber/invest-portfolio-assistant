@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { CATALOG, REFERENCE_PRICES } from "../lib/allocation/instruments.ts";
 import { headlinesFor } from "../lib/market/news.ts";
+import { BENCHMARK_META, chooseSetTri } from "../lib/market/benchmarks.ts";
 import { projectFromProxy } from "../lib/market/series.ts";
 import { buildFallbackSnapshot } from "../lib/market/snapshot.ts";
 import type { MarketSnapshot } from "../lib/market/snapshot.ts";
@@ -18,7 +19,7 @@ function readExisting(): MarketSnapshot | null {
 }
 
 function symbolsToFetch(): string[] {
-  const symbols = new Set<string>(["THB=X", "^SET.BK", "GLD"]);
+  const symbols = new Set<string>(["THB=X", "^SET.BK", "GLD", "ACWI", "^SETTRI.BK"]);
   for (const item of CATALOG) {
     if (item.yahooSymbol) symbols.add(item.yahooSymbol);
     if (item.proxyYahoo) symbols.add(item.proxyYahoo);
@@ -52,7 +53,7 @@ async function main() {
 
   const base: MarketSnapshot = previous ?? fallback;
   const fetched = await mapPool(symbolsToFetch(), 6, async (symbol) => {
-    const bars = await fetchYahooDaily(symbol);
+    const bars = await fetchYahooDaily(symbol, { adjusted: symbol === "ACWI" });
     return { symbol, bars };
   });
   let hits = 0;
@@ -74,6 +75,11 @@ async function main() {
       currency: item.tradingCurrency,
       closes: projectFromProxy(proxy, anchor),
     };
+  }
+  const setTri = chooseSetTri(base.bars);
+  if (setTri.closes.length) {
+    base.bars.SETTRI = { currency: "THB", closes: setTri.closes };
+    base.benchmarks = [setTri.meta, BENCHMARK_META[1]];
   }
   const fx = base.bars["THB=X"]?.closes.at(-1)?.close;
   if (fx) base.fx = fx;

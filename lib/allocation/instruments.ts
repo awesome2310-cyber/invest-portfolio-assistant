@@ -90,9 +90,9 @@ export const CATALOG: CatalogItem[] = [
     vehicle: "mutual_fund",
     listing: "unlisted",
     tradingCurrency: "THB",
-    expenseRatio: null,
+    expenseRatio: 0.0063891647,
     expenseNote:
-      "Passive Thai equity fund aiming at the SETESG total return index. The expense ratio is on the SCBAM factsheet and is not hardcoded here.",
+      "Total expense 0.6389% of NAV on the SCBAM summary prospectus for SCBTP(ThaiESG) as of 30 Sep 2026. The desk symbol is the accumulation class. Front-end and back-end were waived. The e-channel class was cheaper. Confirm the class. See lib/allocation/expenses.ts.",
     priceNote:
       "Reference NAV of 12 baht, for unit arithmetic only. The chart is a proxy that follows TDEX, not the fund's official NAV.",
     role: "core",
@@ -201,9 +201,9 @@ export const CATALOG: CatalogItem[] = [
     vehicle: "mutual_fund",
     listing: "unlisted",
     tradingCurrency: "THB",
-    expenseRatio: null,
+    expenseRatio: 0.006375,
     expenseNote:
-      "Kasikorn feeder into iShares Core S&P 500 ETF (IVV), whose issuer expense ratio is 0.03%. The Thai feeder adds its own fee. KAsset factsheet as of 30 Sep 2026. FX hedging is dynamic, at the manager's discretion.",
+      "Total fee 0.6375% of NAV, KAsset factsheet for K-US500X-A(A) as of 30 Oct 2026. Front-end waived, back-end actually 0.15%, brokerage fee-in 0.10%. FX hedging is dynamic: 81.96% hedged on that factsheet.",
     priceNote:
       "Reference NAV of 15 baht, for unit arithmetic only. The chart follows VOO and is not the fund's official NAV.",
     role: "core",
@@ -316,9 +316,9 @@ export const CATALOG: CatalogItem[] = [
     vehicle: "reit",
     listing: "SET",
     tradingCurrency: "THB",
-    expenseRatio: null,
+    expenseRatio: 0.005287,
     expenseNote:
-      "A trust, not a mutual fund. Costs sit in the trust deed rather than a single expense ratio.",
+      "Trust-level manager, trustee and registrar fees were about 0.529% of average net assets in 2025 (CPNREIT annual report 2025). Not a mutual-fund TER. Property operating costs are already inside the distribution.",
     priceNote: "SET market price.",
     role: "core",
     access: [ACCESS.setReit],
@@ -335,9 +335,9 @@ export const CATALOG: CatalogItem[] = [
     vehicle: "reit",
     listing: "SET",
     tradingCurrency: "THB",
-    expenseRatio: null,
+    expenseRatio: 0.003262,
     expenseNote:
-      "Industrial and logistics REIT. Costs sit in the trust deed. Lease terms matter more than a headline yield.",
+      "Manager, trustee and registrar fees were about 0.326% of average net assets in 2025 (WHART financial statements, year ended 31 Dec 2025). Property costs and interest are already inside the distribution.",
     priceNote: "SET market price.",
     role: "core",
     access: [ACCESS.setReit],
@@ -372,9 +372,9 @@ export const CATALOG: CatalogItem[] = [
     vehicle: "mutual_fund",
     listing: "unlisted",
     tradingCurrency: "THB",
-    expenseRatio: null,
+    expenseRatio: 0.002652,
     expenseNote:
-      "Thai money-market fund investing in short government and Bank of Thailand paper. The fee is on the KAsset factsheet.",
+      "Total fee 0.2652% of NAV, KAsset factsheet for K-CASH-A as of 30 Oct 2026. No front-end or back-end fee.",
     priceNote: "Reference NAV of 13.20 baht, for unit arithmetic only.",
     role: "core",
     access: [ACCESS.bankFund],

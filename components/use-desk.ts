@@ -5,7 +5,7 @@ import { buildBook } from "@/lib/desk/book";
 import type { DeskBook, DeskRecord } from "@/lib/desk/book";
 import { assetUrl } from "@/lib/asset";
 import type { MarketSnapshot } from "@/lib/market/snapshot";
-import { readDesk } from "@/lib/storage";
+import { readDesk, readDeskFromIdb, writeDesk } from "@/lib/storage";
 
 export function useDesk() {
   const [snapshot, setSnapshot] = useState<MarketSnapshot | null>(null);
@@ -16,6 +16,11 @@ export function useDesk() {
     let cancel = false;
     const sync = () => setRecord(readDesk());
     sync();
+    if (!readDesk()) {
+      void readDeskFromIdb().then((stored) => {
+        if (stored && !readDesk()) writeDesk(stored);
+      });
+    }
     window.addEventListener("sathorn-desk", sync);
     fetch(assetUrl("/market/snapshot.json"))
       .then((response) => {

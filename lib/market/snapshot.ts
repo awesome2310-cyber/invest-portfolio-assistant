@@ -2,6 +2,7 @@ import { DEFAULT_FX_USDTHB } from "@/lib/allocation/assumptions";
 import { CATALOG, REFERENCE_PRICES } from "@/lib/allocation/instruments";
 import { hashSeed } from "@/lib/allocation/math";
 import { scoreHeadline } from "@/lib/sentiment/lexicon";
+import { BENCHMARK_META, setTriProxyCloses } from "@/lib/market/benchmarks";
 import {
   bangkokToday,
   businessDaysEnding,
@@ -24,12 +25,20 @@ export interface SnapshotNews {
   method: "lexicon" | "llm";
 }
 
+export interface BenchmarkMeta {
+  id: string;
+  label: string;
+  proxy: boolean;
+  note: string;
+}
+
 export interface MarketSnapshot {
   generatedAt: string;
   source: "seed" | "yahoo" | "mixed";
   fx: number;
   bars: Record<string, { currency: string; closes: SnapshotBar[] }>;
   news: Record<string, SnapshotNews[]>;
+  benchmarks?: BenchmarkMeta[];
 }
 
 const SEED_NEWS: { symbol: string; title: string; daysAgo: number }[] = [
@@ -91,6 +100,19 @@ export function buildFallbackSnapshot(now = new Date()): MarketSnapshot {
     });
   }
 
+  const setIndex = series.get("^SET.BK");
+  if (setIndex) series.set("SETTRI", { currency: "THB", closes: setTriProxyCloses(setIndex.closes) });
+  series.set("ACWI", {
+    currency: "USD",
+    closes: geometricToEnd({
+      endPrice: 151.38,
+      annualReturn: 0.08,
+      annualVol: 0.15,
+      dates,
+      seed: hashSeed("ACWI"),
+    }),
+  });
+
   const news: MarketSnapshot["news"] = {};
   for (const sample of SEED_NEWS) {
     const published = new Date(now.getTime() - sample.daysAgo * 86400000).toISOString();
@@ -112,6 +134,7 @@ export function buildFallbackSnapshot(now = new Date()): MarketSnapshot {
     fx,
     bars: Object.fromEntries(series),
     news,
+    benchmarks: BENCHMARK_META,
   };
 }
 

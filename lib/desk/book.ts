@@ -11,6 +11,7 @@ import type { MarketSnapshot } from "@/lib/market/snapshot";
 import { closeOn } from "@/lib/market/snapshot";
 import { dispatchNotification } from "@/lib/notify";
 import type { DeliveryResult } from "@/lib/notify";
+import type { Ledger } from "@/lib/portfolio/types";
 import { buildIndexedSeries, toPortfolio } from "@/lib/server/valuation";
 
 export const DEMO_PLAN: PlanInput = {
@@ -30,6 +31,8 @@ export interface DeskRecord {
   savedAt: string;
   dismissed: string[];
   thresholds: AlertThresholds;
+  /** Buys, sells, dividends and fees. Missing on a desk saved before the ledger. */
+  ledger?: Ledger;
 }
 
 export interface BookHolding {

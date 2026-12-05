@@ -1,0 +1,3 @@
+date,account,type,symbol,quantity,price,currency,fee,fx,withholding,note
+2025-01-08,Bualuang Online,buy,PTT.BK,100,37.50,THB,16.00,1,0,Example row. Delete it before you import your own file.
+2025-06-12,Bualuang Online,dividend,PTT.BK,100,1.00,THB,0,1,10,Example dividend. Gross is quantity times price. Withholding is separate.

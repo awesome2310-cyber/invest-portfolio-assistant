@@ -144,6 +144,30 @@ export function PriceChart({ bars }: { bars: { date: string; close: number }[] }
   );
 }
 
+export function BenchmarkChart({
+  series,
+}: {
+  series: { date: string; portfolio: number; setTri: number | null; acwi: number | null }[];
+}) {
+  const t = useT();
+  const data = series.filter((point, index) => index % (series.length > 220 ? 2 : 1) === 0 || index === series.length - 1);
+  return (
+    <div className="h-64">
+      <ResponsiveContainer width="100%" height="100%">
+        <ComposedChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
+          <CartesianGrid stroke="#e6dfd2" vertical={false} />
+          <XAxis dataKey="date" tickFormatter={(value: string) => value.slice(2, 7)} minTickGap={24} stroke="#8a8175" fontSize={12} />
+          <YAxis domain={["auto", "auto"]} stroke="#8a8175" fontSize={12} width={40} />
+          <Tooltip formatter={(value) => (value == null ? "—" : Number(value).toFixed(1))} />
+          <Line dataKey="portfolio" name={t("portfolio.book")} stroke="#1f6f6a" dot={false} strokeWidth={2} connectNulls />
+          <Line dataKey="setTri" name={t("portfolio.setTri")} stroke="#b4532a" dot={false} strokeWidth={1.5} connectNulls />
+          <Line dataKey="acwi" name={t("portfolio.acwi")} stroke="#24312e" dot={false} strokeWidth={1.5} connectNulls />
+        </ComposedChart>
+      </ResponsiveContainer>
+    </div>
+  );
+}
+
 export function formatPctLabel(value: number) {
   return formatPct(value);
 }

@@ -30,7 +30,7 @@ The method is `glide-path-plus-risk-parity-v1`, spelled out on `/method`.
 4. A regional preference moves six points between Thai and global equities. There is no leverage.
 5. Each sleeve is split into concrete lines: SET ETFs, REITs and blue chips, Thai mutual funds (including a ThaiESG passive fund when you ask), and US-listed ETFs. SET lines round to a board lot of 100. The projection is a monthly Monte Carlo with contributions.
 
-Planning returns and volatilities are long-run priors in baht terms, not a fit to one sample. Expense ratios are taken from 2026 factsheets where we checked them (TDEX, K-FIXED-A, K-GOLD-A(A), and the large US ETFs) and left blank otherwise.
+Planning returns and volatilities are long-run priors in baht terms, not a fit to one sample. Every instrument has an expense ratio in `lib/allocation/expenses.ts`, with the document it came from. US ETF ratios that were not re-downloaded on 5 Dec 2026 are marked in that file. REIT figures are the trust-level manager, trustee and registrar fees over average net assets, not a mutual-fund TER.
 
 News tone uses a small financial word list. If `OPENAI_API_KEY` is set, headline batches are also scored by that model and the lexicon is the fallback when the call fails.
 
@@ -49,7 +49,23 @@ Optional, only for the scheduled headline model:
 | `SMTP_URL` | Reserved for the email stub |
 | `LINE_CHANNEL_ACCESS_TOKEN` | Reserved for the email/LINE stub shown on each alert. Nothing is sent. |
 
-The interface strings are in `messages/en.json` and `messages/th.json`. The language switch falls back to English for any key Thai does not override. The calculation notes stay in English.
+The interface strings are in `messages/en.json` and `messages/th.json`. The language switch falls back to English for any key Thai does not override. Benchmark notes and the tax source list stay in English.
+
+## The transaction log
+
+The Portfolio screen is a second book, stored in the same browser file as the plan (`localStorage`, mirrored to IndexedDB). It is not the allocation worksheet on the desk. The worksheet still replays a target mix. The log is the buys, sells, dividends and fees you type or import.
+
+Cost is average cost, kept separately in each account. That is the convention Thai brokers and fund platforms usually print. A buy, including commission, updates the average. A sale realizes the gap between the proceeds and that average. A dividend is income and does not change the average. Unrealized profit in baht uses the exchange rate on the trade for the cost and today's rate for the market value.
+
+Time-weighted return breaks the history on days cash moves, then compounds the daily gains after adding dividends back. Money-weighted return is XIRR on a 365-day count. The change in market value is split into net contributions and market gain. Dividends sit beside that split because they are not inside the market value.
+
+Benchmarks are a Thai total-return line and ACWI. Yahoo Finance does not publish SET TRI, and on 5 Dec 2026 its chart API returned only the latest SET level, so the shipped line is the price of TDEX, which tracks the SET50 total return index. That is a large-cap proxy, labeled on the screen. If a longer SET index history is stored, the line instead compounds that history with a flat 3% a year for dividends. ACWI is the adjusted close of the iShares MSCI ACWI ETF, a proxy for the MSCI ACWI index, not the index. The weekday job refreshes both. See `lib/market/benchmarks.ts`.
+
+CSV import accepts a generic template in `public/templates/sathorn-generic.csv`, a Settrade-style broker file, and a Thai fund-platform file. Any other header row can be mapped. The demo log is a made-up history across a Thai broker, a bank fund platform, and an offshore broker, with fees and a W-8BEN assumption filled in so the new screens are not empty.
+
+Costs use the cited expense ratios, the loads on the factsheets, the commission tariff on each account, and an FX spread you can edit. The long-run drag compounds the planning return with and without those costs over the timeline on the plan. It is not a forecast.
+
+Tax sketches on that page follow Revenue Department instructions Por. 161/2566 and Por. 162/2566 for foreign income brought into Thailand, 10% Thai dividend withholding, 15% US dividend withholding with a W-8BEN and 30% without, the ThaiESG / RMF / SSF caps, and the US estate-tax filing threshold of 60,000 dollars for a nonresident who is not a US citizen. Sources and the date checked (5 December 2026) are on the page. A 2025 draft that would exempt foreign income remitted within two tax years is not applied. None of this is a filing position.
 
 ## Tests
 
@@ -57,7 +73,7 @@ The interface strings are in `messages/en.json` and `messages/th.json`. The lang
 npm test
 ```
 
-Vitest covers the allocation constraints (weights, glide path, risk tilt, volatility math), the Monte Carlo ordering, instrument board lots and the ThaiESG cap, alert actions, and the sentiment lexicon.
+Vitest covers the allocation constraints (weights, glide path, risk tilt, volatility math), the Monte Carlo ordering, instrument board lots and the ThaiESG cap, alert actions, the sentiment lexicon, average cost and profit, time-weighted and money-weighted returns, cost drag, and the tax sketches.
 
 ## Deploy on GitHub Pages
 

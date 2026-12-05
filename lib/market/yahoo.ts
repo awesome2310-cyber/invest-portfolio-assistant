@@ -4,7 +4,7 @@ export interface YahooBar {
   currency: string;
 }
 
-export async function fetchYahooDaily(symbol: string): Promise<YahooBar[] | null> {
+export async function fetchYahooDaily(symbol: string, options?: { adjusted?: boolean }): Promise<YahooBar[] | null> {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=2y&interval=1d`;
   try {
     const response = await fetch(url, {
@@ -21,13 +21,15 @@ export async function fetchYahooDaily(symbol: string): Promise<YahooBar[] | null
         result?: {
           timestamp?: number[];
           meta?: { currency?: string };
-          indicators?: { quote?: { close?: (number | null)[] }[] };
+          indicators?: { quote?: { close?: (number | null)[] }[]; adjclose?: { adjclose?: (number | null)[] }[] };
         }[];
       };
     };
     const result = payload.chart?.result?.[0];
     if (!result?.timestamp?.length) return null;
-    const closes = result.indicators?.quote?.[0]?.close ?? [];
+    const rawClose = result.indicators?.quote?.[0]?.close ?? [];
+    const adjusted = result.indicators?.adjclose?.[0]?.adjclose;
+    const closes = options?.adjusted && adjusted?.length ? adjusted : rawClose;
     const currency = result.meta?.currency || "USD";
     const bars: YahooBar[] = [];
     for (let index = 0; index < result.timestamp.length; index += 1) {

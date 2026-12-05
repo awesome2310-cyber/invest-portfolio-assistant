@@ -31,6 +31,8 @@ describe("browser desk", () => {
     const parsed = parseDesk(JSON.stringify(record));
     expect(parsed.plan.amount).toBe(2_500_000);
     expect(parsed.mode).toBe("demo");
+    expect(parsed.ledger?.transactions.length).toBeGreaterThan(10);
+    expect(parsed.ledger?.costMethod).toBe("average");
     expect(() => parseDesk("{}")).toThrow();
   });
 });

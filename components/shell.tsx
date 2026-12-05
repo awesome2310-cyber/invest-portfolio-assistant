@@ -54,6 +54,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   const links = [
     { href: "/plan", label: t("nav.plan") },
     { href: "/dashboard", label: t("nav.desk") },
+    { href: "/portfolio", label: t("nav.portfolio") },
     { href: "/alerts", label: t("nav.alerts") },
   ];
   return (
@@ -93,12 +94,12 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </div>
       </footer>
       <nav className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 backdrop-blur md:hidden">
-        <ul className="grid grid-cols-3">
+        <ul className="grid grid-cols-4">
           {links.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
-                className={`block py-3 text-center text-sm ${pathname.startsWith(link.href) ? "text-foreground" : "text-muted-foreground"}`}
+                className={`block py-3 text-center text-xs sm:text-sm ${pathname.startsWith(link.href) ? "text-foreground" : "text-muted-foreground"}`}
               >
                 {link.label}
               </Link>

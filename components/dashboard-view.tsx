@@ -7,10 +7,11 @@ import { useDesk } from "@/components/use-desk";
 import { useT } from "@/components/i18n-provider";
 import { Button } from "@/components/ui/button";
 import { formatCompactDate, formatMoney, formatPct, formatSignedPct, formatUnits } from "@/lib/format";
+import { buildReport } from "@/lib/portfolio/report";
 
 export function DashboardView() {
   const t = useT();
-  const { phase, book } = useDesk();
+  const { phase, book, snapshot, record } = useDesk();
   if (phase === "loading") return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
   if (phase === "error") return <p className="text-sm text-muted-foreground">The market file could not be read.</p>;
   if (!book) {
@@ -25,6 +26,7 @@ export function DashboardView() {
     );
   }
   const gain = book.cost > 0 ? book.marketValue / book.cost - 1 : 0;
+  const ledgerReport = snapshot && record?.ledger?.transactions.length ? buildReport(record.ledger, snapshot, record.plan) : null;
   return (
     <div className="space-y-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
@@ -49,6 +51,32 @@ export function DashboardView() {
         {book.source === "seed" ? t("desk.seedNote") : t("desk.liveNote", { when: book.generatedAt.slice(0, 16).replace("T", " ") })}
         {book.mode === "demo" ? ` ${t("desk.demoTilt")}` : ""}
       </p>
+
+      {ledgerReport ? (
+        <section className="rounded-2xl border border-border bg-card p-4">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2 className="font-heading text-2xl">{t("desk.ledgerTitle")}</h2>
+              <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted-foreground">{t("desk.ledgerNote")}</p>
+            </div>
+            <Link href="/portfolio" className="text-sm underline underline-offset-4">
+              {t("desk.ledgerLink")}
+            </Link>
+          </div>
+          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            <Stat label={t("desk.market")} value={formatMoney(ledgerReport.totals.marketValue, ledgerReport.currency)} />
+            <Stat label={t("desk.gain")} value={formatMoney(ledgerReport.totals.unrealized + ledgerReport.totals.realized, ledgerReport.currency)} />
+            <Stat label={t("portfolio.income")} value={formatMoney(ledgerReport.totals.income, ledgerReport.currency)} />
+          </div>
+        </section>
+      ) : (
+        <p className="text-sm text-muted-foreground">
+          {t("desk.ledgerEmpty")}{" "}
+          <Link href="/portfolio" className="underline underline-offset-4">
+            {t("desk.ledgerLink")}
+          </Link>
+        </p>
+      )}
 
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <Stat label={t("desk.market")} value={formatMoney(book.marketValue, book.plan.currency)} />
