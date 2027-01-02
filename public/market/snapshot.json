@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:58:56.275Z",
+  "generatedAt": "2027-01-02T02:47:16.411Z",
   "source": "mixed",
   "fx": 34,
   "bars": {
@@ -37825,7 +37825,7 @@
       "closes": [
         {
           "date": "2025-01-02",
-          "close": 113.83366394042969
+          "close": 113.83365631103516
         },
         {
           "date": "2025-01-03",
@@ -37865,7 +37865,7 @@
         },
         {
           "date": "2025-01-17",
-          "close": 116.09539031982422
+          "close": 116.09538269042969
         },
         {
           "date": "2025-01-21",
@@ -37873,15 +37873,15 @@
         },
         {
           "date": "2025-01-22",
-          "close": 117.84263610839844
+          "close": 117.84264373779297
         },
         {
           "date": "2025-01-23",
-          "close": 118.49300384521484
+          "close": 118.49301147460938
         },
         {
           "date": "2025-01-24",
-          "close": 118.4832992553711
+          "close": 118.48329162597656
         },
         {
           "date": "2025-01-27",
@@ -37889,15 +37889,15 @@
         },
         {
           "date": "2025-01-28",
-          "close": 117.84263610839844
+          "close": 117.84264373779297
         },
         {
           "date": "2025-01-29",
-          "close": 117.49319458007812
+          "close": 117.49320220947266
         },
         {
           "date": "2025-01-30",
-          "close": 118.39594268798828
+          "close": 118.39593505859375
         },
         {
           "date": "2025-01-31",
@@ -37905,7 +37905,7 @@
         },
         {
           "date": "2025-02-03",
-          "close": 116.68750762939453
+          "close": 116.68751525878906
         },
         {
           "date": "2025-02-04",
@@ -37917,15 +37917,15 @@
         },
         {
           "date": "2025-02-06",
-          "close": 118.72598266601562
+          "close": 118.7259750366211
         },
         {
           "date": "2025-02-07",
-          "close": 117.77469635009766
+          "close": 117.77468872070312
         },
         {
           "date": "2025-02-10",
-          "close": 118.72598266601562
+          "close": 118.7259750366211
         },
         {
           "date": "2025-02-11",
@@ -37953,11 +37953,11 @@
         },
         {
           "date": "2025-02-20",
-          "close": 120.18201446533203
+          "close": 120.18202209472656
         },
         {
           "date": "2025-02-21",
-          "close": 118.5512466430664
+          "close": 118.55125427246094
         },
         {
           "date": "2025-02-24",
@@ -37993,7 +37993,7 @@
         },
         {
           "date": "2025-03-06",
-          "close": 115.22175598144531
+          "close": 115.22174835205078
         },
         {
           "date": "2025-03-07",
@@ -38009,7 +38009,7 @@
         },
         {
           "date": "2025-03-12",
-          "close": 113.07652282714844
+          "close": 113.0765151977539
         },
         {
           "date": "2025-03-13",
@@ -38021,7 +38021,7 @@
         },
         {
           "date": "2025-03-17",
-          "close": 115.14411163330078
+          "close": 115.14410400390625
         },
         {
           "date": "2025-03-18",
@@ -38049,7 +38049,7 @@
         },
         {
           "date": "2025-03-26",
-          "close": 114.97907257080078
+          "close": 114.97908020019531
         },
         {
           "date": "2025-03-27",
@@ -38057,7 +38057,7 @@
         },
         {
           "date": "2025-03-28",
-          "close": 112.8338394165039
+          "close": 112.83383178710938
         },
         {
           "date": "2025-03-31",
@@ -38069,7 +38069,7 @@
         },
         {
           "date": "2025-04-02",
-          "close": 113.95985412597656
+          "close": 113.95984649658203
         },
         {
           "date": "2025-04-03",
@@ -38081,7 +38081,7 @@
         },
         {
           "date": "2025-04-07",
-          "close": 101.89409637451172
+          "close": 101.89408874511719
         },
         {
           "date": "2025-04-08",
@@ -38101,11 +38101,11 @@
         },
         {
           "date": "2025-04-14",
-          "close": 109.34905242919922
+          "close": 109.34904479980469
         },
         {
           "date": "2025-04-15",
-          "close": 109.41698455810547
+          "close": 109.4169921875
         },
         {
           "date": "2025-04-16",
@@ -38113,7 +38113,7 @@
         },
         {
           "date": "2025-04-17",
-          "close": 108.13567352294922
+          "close": 108.13566589355469
         },
         {
           "date": "2025-04-21",
@@ -38137,7 +38137,7 @@
         },
         {
           "date": "2025-04-28",
-          "close": 112.98916625976562
+          "close": 112.9891586303711
         },
         {
           "date": "2025-04-29",
@@ -38149,7 +38149,7 @@
         },
         {
           "date": "2025-05-01",
-          "close": 113.97926330566406
+          "close": 113.9792709350586
         },
         {
           "date": "2025-05-02",
@@ -38169,7 +38169,7 @@
         },
         {
           "date": "2025-05-08",
-          "close": 115.48384857177734
+          "close": 115.48385620117188
         },
         {
           "date": "2025-05-09",
@@ -38181,7 +38181,7 @@
         },
         {
           "date": "2025-05-13",
-          "close": 119.08512878417969
+          "close": 119.08513641357422
         },
         {
           "date": "2025-05-14",
@@ -38193,7 +38193,7 @@
         },
         {
           "date": "2025-05-16",
-          "close": 120.40528869628906
+          "close": 120.40528106689453
         },
         {
           "date": "2025-05-19",
@@ -38209,7 +38209,7 @@
         },
         {
           "date": "2025-05-22",
-          "close": 119.08512878417969
+          "close": 119.08513641357422
         },
         {
           "date": "2025-05-23",
@@ -38229,7 +38229,7 @@
         },
         {
           "date": "2025-05-30",
-          "close": 120.02671813964844
+          "close": 120.0267105102539
         },
         {
           "date": "2025-06-02",
@@ -38237,7 +38237,7 @@
         },
         {
           "date": "2025-06-03",
-          "close": 121.19153594970703
+          "close": 121.19154357910156
         },
         {
           "date": "2025-06-04",
@@ -38257,7 +38257,7 @@
         },
         {
           "date": "2025-06-10",
-          "close": 122.81260681152344
+          "close": 122.81261444091797
         },
         {
           "date": "2025-06-11",
@@ -38269,11 +38269,11 @@
         },
         {
           "date": "2025-06-13",
-          "close": 121.71572875976562
+          "close": 121.7157211303711
         },
         {
           "date": "2025-06-16",
-          "close": 122.78292846679688
+          "close": 122.7829360961914
         },
         {
           "date": "2025-06-17",
@@ -38297,7 +38297,7 @@
         },
         {
           "date": "2025-06-25",
-          "close": 123.65353393554688
+          "close": 123.65352630615234
         },
         {
           "date": "2025-06-26",
@@ -38309,23 +38309,23 @@
         },
         {
           "date": "2025-06-30",
-          "close": 125.7957763671875
+          "close": 125.79576873779297
         },
         {
           "date": "2025-07-01",
-          "close": 125.727294921875
+          "close": 125.72730255126953
         },
         {
           "date": "2025-07-02",
-          "close": 126.2359619140625
+          "close": 126.23596954345703
         },
         {
           "date": "2025-07-03",
-          "close": 126.95980834960938
+          "close": 126.9598159790039
         },
         {
           "date": "2025-07-07",
-          "close": 125.8544692993164
+          "close": 125.85446166992188
         },
         {
           "date": "2025-07-08",
@@ -38333,7 +38333,7 @@
         },
         {
           "date": "2025-07-09",
-          "close": 126.75440216064453
+          "close": 126.75439453125
         },
         {
           "date": "2025-07-10",
@@ -38341,7 +38341,7 @@
         },
         {
           "date": "2025-07-11",
-          "close": 126.38268280029297
+          "close": 126.3826904296875
         },
         {
           "date": "2025-07-14",
@@ -38353,11 +38353,11 @@
         },
         {
           "date": "2025-07-16",
-          "close": 126.5196304321289
+          "close": 126.51962280273438
         },
         {
           "date": "2025-07-17",
-          "close": 127.02828979492188
+          "close": 127.02830505371094
         },
         {
           "date": "2025-07-18",
@@ -38409,11 +38409,11 @@
         },
         {
           "date": "2025-08-05",
-          "close": 126.97938537597656
+          "close": 126.9793930053711
         },
         {
           "date": "2025-08-06",
-          "close": 127.92823028564453
+          "close": 127.9282455444336
         },
         {
           "date": "2025-08-07",
@@ -38425,7 +38425,7 @@
         },
         {
           "date": "2025-08-11",
-          "close": 128.64231872558594
+          "close": 128.64230346679688
         },
         {
           "date": "2025-08-12",
@@ -38433,7 +38433,7 @@
         },
         {
           "date": "2025-08-13",
-          "close": 130.64759826660156
+          "close": 130.64761352539062
         },
         {
           "date": "2025-08-14",
@@ -38441,7 +38441,7 @@
         },
         {
           "date": "2025-08-15",
-          "close": 130.47152709960938
+          "close": 130.47154235839844
         },
         {
           "date": "2025-08-18",
@@ -38457,7 +38457,7 @@
         },
         {
           "date": "2025-08-21",
-          "close": 129.16073608398438
+          "close": 129.16075134277344
         },
         {
           "date": "2025-08-22",
@@ -38485,11 +38485,11 @@
         },
         {
           "date": "2025-09-02",
-          "close": 129.6107177734375
+          "close": 129.61073303222656
         },
         {
           "date": "2025-09-03",
-          "close": 130.1585235595703
+          "close": 130.15850830078125
         },
         {
           "date": "2025-09-04",
@@ -38501,7 +38501,7 @@
         },
         {
           "date": "2025-09-08",
-          "close": 131.7823028564453
+          "close": 131.78231811523438
         },
         {
           "date": "2025-09-09",
@@ -38529,7 +38529,7 @@
         },
         {
           "date": "2025-09-17",
-          "close": 133.98324584960938
+          "close": 133.98326110839844
         },
         {
           "date": "2025-09-18",
@@ -38537,7 +38537,7 @@
         },
         {
           "date": "2025-09-19",
-          "close": 134.75601196289062
+          "close": 134.7560272216797
         },
         {
           "date": "2025-09-22",
@@ -38561,11 +38561,11 @@
         },
         {
           "date": "2025-09-29",
-          "close": 134.67776489257812
+          "close": 134.67774963378906
         },
         {
           "date": "2025-09-30",
-          "close": 135.22555541992188
+          "close": 135.22557067871094
         },
         {
           "date": "2025-10-01",
@@ -38577,7 +38577,7 @@
         },
         {
           "date": "2025-10-03",
-          "close": 136.4580841064453
+          "close": 136.45806884765625
         },
         {
           "date": "2025-10-06",
@@ -38585,11 +38585,11 @@
         },
         {
           "date": "2025-10-07",
-          "close": 136.17442321777344
+          "close": 136.17440795898438
         },
         {
           "date": "2025-10-08",
-          "close": 136.97654724121094
+          "close": 136.97653198242188
         },
         {
           "date": "2025-10-09",
@@ -38605,15 +38605,15 @@
         },
         {
           "date": "2025-10-14",
-          "close": 134.67776489257812
+          "close": 134.67774963378906
         },
         {
           "date": "2025-10-15",
-          "close": 135.53858947753906
+          "close": 135.53857421875
         },
         {
           "date": "2025-10-16",
-          "close": 135.06906127929688
+          "close": 135.0690460205078
         },
         {
           "date": "2025-10-17",
@@ -38665,15 +38665,15 @@
         },
         {
           "date": "2025-11-04",
-          "close": 136.85916137695312
+          "close": 136.85914611816406
         },
         {
           "date": "2025-11-05",
-          "close": 137.49496459960938
+          "close": 137.49497985839844
         },
         {
           "date": "2025-11-06",
-          "close": 136.3015594482422
+          "close": 136.30157470703125
         },
         {
           "date": "2025-11-07",
@@ -38681,7 +38681,7 @@
         },
         {
           "date": "2025-11-10",
-          "close": 138.49273681640625
+          "close": 138.4927215576172
         },
         {
           "date": "2025-11-11",
@@ -38697,7 +38697,7 @@
         },
         {
           "date": "2025-11-14",
-          "close": 137.0254364013672
+          "close": 137.02545166015625
         },
         {
           "date": "2025-11-17",
@@ -38705,7 +38705,7 @@
         },
         {
           "date": "2025-11-18",
-          "close": 134.3940887451172
+          "close": 134.39410400390625
         },
         {
           "date": "2025-11-19",
@@ -38725,7 +38725,7 @@
         },
         {
           "date": "2025-11-25",
-          "close": 136.57546997070312
+          "close": 136.57545471191406
         },
         {
           "date": "2025-11-26",
@@ -38769,11 +38769,11 @@
         },
         {
           "date": "2025-12-11",
-          "close": 140.05784606933594
+          "close": 140.05783081054688
         },
         {
           "date": "2025-12-12",
-          "close": 138.6785888671875
+          "close": 138.67860412597656
         },
         {
           "date": "2025-12-15",
@@ -41794,6 +41794,14 @@
         "method": "lexicon"
       },
       {
+        "title": "Thailand's Kasikornbank invests $50 million in ride-hailing firm Grab: Reuters - PEI Private Equity",
+        "source": "PEI Private Equity",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMVJNbjBIWFVZQ1FOcW41VzM2TGFNMjhWRTNzNHRBMENYdmJFa1Q5dzB6QkJ4WWl0UDdaRUFHTW1xUWc1bzNxaGV4NUxlZmU1eklyZnpzYnBhdUNSX3JmT3REd19JOTNubHdxSzNUcENhWmhaNUpPcFMyVjBGa25pU180MUpxaDhRMU5lX01uZEpjRVY5NjRXMUJxd1BpRXJFV3pLTTF1NmRZd0lDZF90WGk3ZDhGUmh4a05v?oc=5",
+        "publishedAt": "2018-11-08T08:00:00.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
         "title": "Thailand's First Virtual Bank Clicx Tightens Loan Approvals After Social Media Backlash Over Credit Risks - BigGo Finance",
         "source": "BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QNVFGOFotWElaZzhxVXQxVjlZMlAtTGs2WFZ2Ri1HZno4SXNRN1hTaHJQV182TU82YVFGU2xLU2pHbDU0U0Vmb3VFOG9yLUstbzYwdTBPazRDQWNNeDlCSG0tOTRXdkRiRjAteExNdjJXb0NsM3c?oc=5",
@@ -41808,14 +41816,6 @@
         "publishedAt": "2017-05-24T00:29:55.000Z",
         "sentiment": 0,
         "method": "lexicon"
-      },
-      {
-        "title": "True Corporation Public Company Limited (TRUE.BK) stock price, news, quote and history - Yahoo Finance Australia",
-        "source": "Yahoo Finance Australia",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDTlVvSkhMN1RDSThYWjl6ZUllZmhLNUN1U3VWWnFRa241Rmp2aW1KcUFkUkRVRVRvbVhZVWdmTHlVMWFpVHdRd3gyN2NUTEpmN2piMUZR?oc=5",
-        "publishedAt": "2017-08-22T23:48:59.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
       }
     ],
     "CPNREIT.BK": [
@@ -41824,6 +41824,14 @@
         "source": "Yahoo Finance Australia",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wY256R3FJT3R4MUw1S2Y2T2dtUmhWWHhRZi1QMDQzN1NiSUE2UUttTG95UGF3Z0VrLXhPVWJVZzVfSGV4YTUxMlhuekFCT2g4MzRad3ZlS1I?oc=5",
         "publishedAt": "2024-07-19T03:56:19.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "KTBST Mixed Freehold and Leasehold Real Estate Investment Trust (KTBSTMR.BK) - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02MGtSZG43LUhYazJ4LW5hblBJZXdTS0NkbEtTZWFWV2hod2dwRlJxSU9VSlBjWXJmWVA5M2lWTE9qMlVkNXZnZC1OdEU0RUs5c0RqT1R2TFhQQQ?oc=5",
+        "publishedAt": "2023-01-07T14:00:27.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
@@ -41858,14 +41866,6 @@
         "publishedAt": "2023-05-30T14:31:38.000Z",
         "sentiment": 0,
         "method": "lexicon"
-      },
-      {
-        "title": "INET Freehold and Leasehold Real Estate Investment Trust (INETREIT.BK) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRc1BxQjRMVUp2Y2pVYVdRN0Q2d05BMjhjWGdObTBsRmJVWkZqdnVWMWllZlBKUnBEN2dWSkFnVlBGY3RZa3JYQVlkTGxucW5aQjJqWTFLdU5kb1E?oc=5",
-        "publishedAt": "2024-02-18T06:05:13.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
       }
     ],
     "TDEX.BK": [
@@ -41896,10 +41896,18 @@
         "method": "lexicon"
       },
       {
-        "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought - Yahoo Finance",
+        "title": "VOO vs. VOOG: One Vanguard ETF Has a Clear Edge for 2027 with 31% Upside - TipRanks",
+        "source": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkl2MGtxTWRuby1FRkIxZTBpOVJNclBuckxmUlhlUmk5UW03a19ua1dSbzV2Nzlfa0stRHBvU2NBMzVIRnVaR3h2c3d3MmJmVy1jZERrUDJ3alp5YnE5VGQxU0YtV1hmVkNaaFBuZWRVY0RuaUQ2TE12REVRRURZWXl6NXBCd2dRNlZHek1fQnp1bWwxUmhHbFQyWVVFRm9xeVVHdmRWaW9xNjQ?oc=5",
+        "publishedAt": "2026-12-31T16:53:04.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund - Yahoo Finance",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEY4MmNhVTctZEtkTmRrXzFrYzhfWGtTUEZNcjhfb240aTU4LThGd2tDRE1KSHh0SkZCOFJjWC1WdEVKRk92Zzlhbi1sYkN1UlZlRHJlUHFMblNubDEzaXI3c3B2Z0RETjNWT1JqdGVLS0NWcjJ1aXpZallhRWEwSVNwUVZHMkg4eUFweUYwbEs?oc=5",
-        "publishedAt": "2026-12-30T22:57:02.000Z",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzFaeDNDeTNaY001czFRQlp5MHRuNW1Nc0JkZ0F4VDd6NDFjZ3FGVGszWXN1R2J5UFM2TmVxV3h6WEVIU2hJWmx0dUhUZTFQdDE4ZlFCYmNOSUZFVjVMNF9raDFoc0dfRVNmdTMzb1hUdUc2OVlGVWREQWUtRTBlaWtlSkZkNGl0VFdSTHpPMWc1WmUwY2RGYS1TRmQ5SnM?oc=5",
+        "publishedAt": "2026-12-31T00:30:36.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
@@ -41912,26 +41920,18 @@
         "method": "lexicon"
       },
       {
-        "title": "VOO vs. VOOG: One Vanguard ETF Has a Clear Edge for 2027 with 31% Upside - TipRanks",
-        "source": "TipRanks",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkl2MGtxTWRuby1FRkIxZTBpOVJNclBuckxmUlhlUmk5UW03a19ua1dSbzV2Nzlfa0stRHBvU2NBMzVIRnVaR3h2c3d3MmJmVy1jZERrUDJ3alp5YnE5VGQxU0YtV1hmVkNaaFBuZWRVY0RuaUQ2TE12REVRRURZWXl6NXBCd2dRNlZHek1fQnp1bWwxUmhHbFQyWVVFRm9xeVVHdmRWaW9xNjQ?oc=5",
-        "publishedAt": "2026-12-31T16:53:04.000Z",
-        "sentiment": 0,
+        "title": "VOO, SPYM and QQQM ETFs Pull Record Inflows in 2026 as Clear Pattern Emerges - Benzinga",
+        "source": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRXNBaWUzUF8yTWJCemJwbVVVT1FJSHBudUFkRFMxZlNESDFiQXQ1SFhiVGZXdmJHVGhseVg3WXAzenJzbHpwRjhVQTRtMUl3RzF4VE1CenJnMVhnU0VtNGFsckptZ1pfVEVhTTFwemNhMXhOcFFYOWN2R0RDbkFtYWtEODlsNzRXNEdpa0NERkZTa2lFTTVKaDFtN1BLNUtXUzNCb2hfOVN2MFVVTU9LYlIzQWNDRDlmSWY3MlVhUi1ONDVtRWUtQngyc0Y?oc=5",
+        "publishedAt": "2027-01-01T16:15:05.000Z",
+        "sentiment": 0.3333333333333333,
         "method": "lexicon"
       },
       {
-        "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000. - The Globe and Mail",
-        "source": "The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVFpueFRfMDNiV2hYVzQyWGRNZW5HZTBhUURseGZVai1ZMVVRUGF3MWZJUC0zNktVUzROMzJTREJqZDQwdkYxelU4UXFEbTNNa1h0UnFCVVFjSFd1WHpnRkowTkk5Wk1SOUU1ckRJMTdLR0toYmRwSWI0OEdJZW04WkxVdjl6eTZCdzZVaUwwT09nZ1dNVVNBTXFYaVgtd1BDWTFKajh0WHg5cmsxaHd4T0swbTFMclktZjZQbzJQUHNfRHRadDYweVZYa3BiZWVJN19ST2lWTkdvWGRJM2xXMGtYVnREV09taWpqX21SYlZONEZld1dXVkNqcXBPQktkVDFNZGswUE5IdU1ZMndrd016NTFWZHZGRkE?oc=5",
-        "publishedAt": "2026-12-31T23:01:28.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "Vanguard's S&P 500 Fund Has Doubled a $10,000 Investment in 4 Years. Here's What I Expect From the Next 4. - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcEZwQXhiVGRmc3U4aFZjLTF3ZnlBcUNNTzhjQV9sZ0NKQ2dfSmM5NzVjR1dQOHlrVHlDN3FJZ29SMVhPTm1wYTVtZF9XdFRBNmJWS3N4aElJMWFubHV6NzF2Mk55djY1R3RSMmlaaW5CNkY1N1p4M2dHb212RTg3alhaTG14ckVnRi1pdWxaanRGNVliMkxoZg?oc=5",
-        "publishedAt": "2026-12-29T23:07:01.000Z",
+        "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000. - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX2h4R3JPWTRCMmhGWG5fa1NTX1BETlNtd3MwcFhqOWliVGRaV2ZuY3JUZDR3SEx5UThhT1VfdlNHY0tIcXhVSjhLQnVIYUZRZDJabzBkTGFza1JfQXNUTDV2Tm9mRVJic3RCMTlrSE8yb2V6TDNNTnJEeUtteGlnUUFTVHJ6Uk9ycnBDN095ZzB5VkYwZlhBN0ZxdHp6ZUdRYnNTbFBTc01hSngzNDJuTmRJUm4zWTc5eVFRLTctQ0prODNTUzE1MU5SYnhKakh4bVVYZS1VdFByM1VLSVpoN3RnUnhqWGtZOEs0MlFEaW8?oc=5",
+        "publishedAt": "2026-12-31T22:33:01.000Z",
         "sentiment": 0,
         "method": "lexicon"
       }
@@ -41956,6 +41956,14 @@
         "method": "lexicon"
       },
       {
+        "title": "Venture Global Inks 20-Year LNG Supply Agreement With Thailand's PTT - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVBiNTVvNEc5V1JpMlNtLUpjbFM1TXo3NS1DZTg0cW5vOXVfc3F3dXJHcHAyTnYwcmxDRmV0ekpzdDBieDdyVjg0eUdha3VrTGM2NXBMMnpnR0drSE0xR1Y0eV84MUxsUTZHS1NPb08yWUE4RVJ6MVR1LWFaR0pKNF9RWkFpT2pmWVRr?oc=5",
+        "publishedAt": "2026-12-24T08:00:00.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
         "title": "BK Technologies: James Teel demos upcoming PTT tethering tech - Urgent Communications",
         "source": "Urgent Communications",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRlEyUFVwV2FjUFZmVHIxcmlIOHd1WHNNa24xX01aSnByal9OMWlPZXRHREZFS2Vsd2FSYjdrQTZCTmo0S0lSMVI0M1U0WFg4bEhrMlpsRnBVeGNDZ0VoTG1hdWs0S2tRVkVzOVFOWk1KTGVyZG8wN0t3SVE2Ul9VeWRkTzVmOW9kWElaY01MZ25jc3NXdFc4cQ?oc=5",
@@ -41968,14 +41976,6 @@
         "source": "Thai PBS World",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUNwQ2V2c1d4UHNkUmxkWlpmSGJfSGl5R1JkTzFzUEQtRDZKSVhqbzZZaGc1b3NtYkpoSG9ZeXZRMy1wUUp1bFFiS2hSUkh6aFZnalFlSXZXdDBwd29hNlRRQWJjbHQ1dlpoNEJoRmpGRlV3am9NQjRoZ0N2RzQ4MFVPa1N2LTlCMWtFbTdDcGdpalJLanJnbWoweFVyN0pjZXExUjhWMDl5aTMxRk9SNQ?oc=5",
         "publishedAt": "2026-04-13T07:00:00.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "Thailand's PTT seeks LNG deals in US Gulf to widen supply base - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVdnZ3RJc0VncWtBOFhMalJ1OFcyUDIyUVVjbGNyMXU5ZHpFbjJVOG9UT3lxb18xbTNRN1FUVDllQTU3Vk0wVnhwa0NsdkpKV3BXeFJJcDFQVWMxN3VsVHBsZlRyUmlpSXl3a3doQlIzT0h2a255RzRKM09EOWhLMmlwZ0c?oc=5",
-        "publishedAt": "2026-09-14T07:00:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
@@ -42006,6 +42006,22 @@
         "method": "lexicon"
       },
       {
+        "title": "Airports of Thailand Public Company Limited (AOT.BK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LREZRS0VuWjhiNGdIb1pBbDE1LVRqeThOSDRpNEx5andWdmZMdDlENmxIVFNfNzdCN0NnZURyRFVhcVYxNzZ0cG9ueUpQeEUtcGowSw?oc=5",
+        "publishedAt": "2017-08-29T23:32:13.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "Airports of Thailand Public Company Limited (AOT.BK) stock price, news, quote and history - Yahoo Finance Australia",
+        "source": "Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZlZfSGg0dzN1SGRidS1OR2t6MU95UVVpUk5WQW5yS3Y2cjQ1WHVRbDB3UGhMYVVtTHpWU0ltbjgtTl92eTlpMk94OFR4ajNpMThuNQ?oc=5",
+        "publishedAt": "2017-06-15T02:25:50.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
         "title": "Airports of Thailand Public Company Limited (AOT.BK) valuation measures and financial statistics - Yahoo Finance Singapore",
         "source": "Yahoo Finance Singapore",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rRGFsMG5jdlh2d2ZYZWhybFVmWkU0SW9ub2FLYTdqRXRrZzF6SDYwcmZlSThRT2R6UUVCTUU4UVZMYTdNQ1R0WXNxbHFkZFdnV2RzU1ZPOUtIR1FSNkgwdW9DM3oyT2ZM?oc=5",
@@ -42028,22 +42044,6 @@
         "publishedAt": "2017-06-08T21:10:09.000Z",
         "sentiment": 0,
         "method": "lexicon"
-      },
-      {
-        "title": "Bangkok Aviation Fuel Services Public Company Limited (BAFS.BK) stock price, news, quote and history - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lZjNJamF2YjJ5NXZ0eEdQUmZYRGVGOGtLemVaQlQzZzN6Z2tic1hFZU9oVmdQdDJmRV8yaTNTby1nWHJsMnRPeTBXdUU3bGwwZDBWUzhR?oc=5",
-        "publishedAt": "2017-06-10T12:41:23.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "SET_SET Index (^SET.BK) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QWXBFNU84SUJzdEF5aGx2akxFNXVHU3hvWnl3WDE4N1BlT3o0SS1DNmU0eVJXejhwc2xjTmF1TUdaMFpobC1Mbm5BbDBSN2x4Ul8tZ1VtcDQ?oc=5",
-        "publishedAt": "2017-05-28T07:42:22.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
       }
     ],
     "WHART.BK": [
@@ -42064,11 +42064,11 @@
         "method": "lexicon"
       },
       {
-        "title": "S Prime Growth Leasehold Real Estate Investment Trust (SPRIME.BK) stock price, news, quote and history - Yahoo Finance Singapore",
-        "source": "Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qNDF2eDNuazNCd1F3NDlaNHg1bkkwOVFYa2FRRmhBM3cxNUZkY3k1UFRlVFhzZkI0YmRPQ3kwMHRGMjB5RWtPdkhZOUFJa0l2SXFGU0JGaHc?oc=5",
-        "publishedAt": "2024-05-31T12:09:00.000Z",
-        "sentiment": 0.3333333333333333,
+        "title": "KTBST Mixed Freehold and Leasehold Real Estate Investment Trust (KTBSTMR.BK) - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02MGtSZG43LUhYazJ4LW5hblBJZXdTS0NkbEtTZWFWV2hod2dwRlJxSU9VSlBjWXJmWVA5M2lWTE9qMlVkNXZnZC1OdEU0RUs5c0RqT1R2TFhQQQ?oc=5",
+        "publishedAt": "2023-01-07T14:00:27.000Z",
+        "sentiment": 0,
         "method": "lexicon"
       },
       {
@@ -42148,18 +42148,18 @@
     ],
     "VXUS": [
       {
-        "title": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000? - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkFkT3JNN0xWdmtfV1lPRnM0cnBheDhIOUkyRnRUOGJ2MkZubjNfSDNRaXdPTV9nZDZHWEJVczJ3TGtqTzVyRFc1bW1sbFFpZTdOWGI3VHRseUtfNlhhLU43Z3duUzNNWXczemVybGNKNUZoV21xdDY3STRBQ1JCbXZOc3czZHVOMXp5eGFLQ3FNSzZRQXV6NFFjQmJ0RnRyVnNtbFNmTQ?oc=5",
+        "title": "Should You Buy Vanguard Total International Stock ETF (VXUS) in December With $2,000? - The Motley Fool",
+        "source": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3NwcGw5X3FJN0txUjlLY3h6VC1wTElqcHJ1N0R0RzZWYmJYcHI5dU8ta2huQ3htbjhDU3pMMkdibDRpbzYwS0ZvWkZianJya1AzS3BPY0RnbE5nUW1zSjR3YVF3akIxMVdtNFpHVy0tZl93WjlPeUE4MFNvWk5EV3dzcjNxS3hvVmpZdTVEeE80YXRqclZJX1Vhb29jZXpjallSSFJLTV9GWmtuOFhhandlV0dQSmJVZUFTWk14eGxvMVlmS1E?oc=5",
         "publishedAt": "2026-12-19T08:00:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
       {
-        "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy - The Motley Fool",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVVjYUFac1R0TEJHY0dXc2ROYWhQUFhWODdyXzFjaVdsZGFxcW02bWRkVlZMQjF0ckNTUnk5WUk3YmtUeUl1WkxrdjROT2pUVVpWQ2JPX0JWRGFranZfN2lLVnZtZkU5ZHYyY1B6Wk93dVY2VWkzSFNCcGNJX05LRkZzWER6V1FhazRFUkgxOGpGWFRTcXl4LTMwbE5QMjlGdmhBc3RkZmo?oc=5",
-        "publishedAt": "2026-12-29T08:20:02.000Z",
+        "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy - Webull",
+        "source": "Webull",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KLXp1T3BjY21BQUtRQm12dDN3ekFZNjFyaEhGdkxKci00OERBQUhHTW40RS1LUzlTZFowUmNiNnhxX1FOSE1BXy1FbEh0cnN5bnctczduM3A?oc=5",
+        "publishedAt": "2026-12-30T19:45:46.000Z",
         "sentiment": -0.3333333333333333,
         "method": "lexicon"
       },
@@ -42167,7 +42167,7 @@
         "title": "US Stocks Pull Ahead of International Stocks in Year-End Sprint - Yahoo Finance",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1V2ZkJPZU8zZlBET3ZVelViS3A5bl9IQlgyRVgyWWNoR2d2VUExV3J6Rmc4TDFFemc5TkVRYjF6YkdUSS1jbnpzR0xHTzR3RDlRT25vSGY4OEdYcGQxNmpWMURTZ05tSERPWi1TWTQ1VG9Udk5nRlhpY2lVMTZPREZLOUFLU2luaExNd29NWjh5d2ZmQTZKdHZ3UXZDa2lQNl9la2xLeldXdw?oc=5",
-        "publishedAt": "2026-12-29T02:23:00.000Z",
+        "publishedAt": "2026-12-28T08:00:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
@@ -42188,10 +42188,10 @@
         "method": "lexicon"
       },
       {
-        "title": "Why I Buy International Stocks: 3 Reasons I Wish I Could Tell All Investors in 2027 - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUFN0UVdqODMyWThnajBkT2hQMENSX2JPLTFFeXVOczA3eDRmSU9fNGhteGdDcl9JSXMwekdTbXpCMDlkd0wwTEJpemN0SVk3YjJkTWRaTzdhaGZrUnROaVdlTjEzQlJEQlVhc0VwVkJ0d2F3a29Ed2Vlbmo1c2pheE5YbFpKX1ZfYjhFNWg4a0FuTVhoR2tIWEdMZTRGbmdZX0ItU1VnN3FyenVxZkpCMA?oc=5",
-        "publishedAt": "2026-12-28T15:35:00.000Z",
+        "title": "3 Best Vanguard ETFs for a Low-Maintenance Portfolio in 2027 - TipRanks",
+        "source": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEh0dEpBQW04LWl4RVN6aXlRRG5xUVJoNGV1ZWlKS3p0VkxyMHIzVmpqTXZLWDNHeHY5TTI1WUdUMXVrellBVWF4MExhaDJkVktVa2hrZjRKQmhuUjRTdE1VMTc0WXRuc041cXhheVE4bnA3c0x0b2plYWh3bmNFZ3d0LVY1eXNHQXpRQlhBWFJGR2tlX09nZHJVOUtQYWs?oc=5",
+        "publishedAt": "2026-12-29T15:33:04.000Z",
         "sentiment": 0,
         "method": "lexicon"
       }
@@ -42248,14 +42248,6 @@
     ],
     "BND": [
       {
-        "title": "3 Best Vanguard Bond ETFs for Steady Income in 2027 - TipRanks",
-        "source": "TipRanks",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT3piWG4weS1JcUt2bUxDcXZKdV9RakRHd29wMHFiekNRWWtIVUlVY1hZWE1aMFhtNU5mRXhvd2lIX1NhNzZ1RWtQRTJFaTFGbWI5Yi11YzA0S2J3cmFGd1lkM3N4Tzc1X2s2a2dLYlJwcXdHLUdrdkVNeUlnbmNiVWc2WU1XZHhUb0psTktyY0pQdTg?oc=5",
-        "publishedAt": "2026-12-31T16:25:25.000Z",
-        "sentiment": 0.3333333333333333,
-        "method": "lexicon"
-      },
-      {
         "title": "The bond fund that helped change how America invests - Vanguard Research",
         "source": "Vanguard Research",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzRBUVA5cDhkMW16ajlNZ05zaVJtYVFyLVRIWFljVWhscHdUcFUtYVU5V3hsSkFsalcwUi1rLXJBQkZuWmRKTHFYMmVUOFpsbW0yckxsejRSOUpOaXRjd2ZnQzdod1RnNUZEdVFsdUY2d0toR3VTN05PVFYyX1N6M3BlazFJakxGbnZzNmROcmNVN2E2a05kTnpOUGR3SlRuRlNQTjJMQ0NnS3oycGtCWVBGWko0MmFOZ216RlFBNXh2ZXpo?oc=5",
@@ -42272,14 +42264,6 @@
         "method": "lexicon"
       },
       {
-        "title": "Bond ETFs Head for First Losing Year Since 2022 - ETF.com",
-        "source": "ETF.com",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWlYd2xvV3ZtakQzNU93SjYzUHdKZjVhSk8yZDJ5Wks3ekZZSGk3SHhmMk05T1k4NTRqV2xjYWVOa2RfV3JlMXFXSXpocXYzRzVPbEtvTFZocm5hMF8zOGVJT3Q4cExZOHhKQlBiUWh6UXd5eG8yVjVpeUlkNUE1TA?oc=5",
-        "publishedAt": "2026-12-28T18:03:00.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
         "title": "Why Vanguard Total Bond Market ETF Earns Gold - Morningstar",
         "source": "Morningstar",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFF5YUZlY1EtYThST0l0OGw1SUUyaUVOdWRHNUxiVDZpTlVmMEkzTllObVRDdTB3MXFDWEN5NWxCcU5xQTBkdU83YjVMRW1FYkVtdEJVU2JEQ0hvTDl4Nlo2ZVBGWThpVTItVVZ1ZVJVZTBuNXhQNlVES3d4SnhxdUdCcnl0dw?oc=5",
@@ -42288,10 +42272,26 @@
         "method": "lexicon"
       },
       {
-        "title": "Waiting Until 70 to Claim Social Security? $300,000 in BND Generates $1,055 a Month at Recent Payouts - 24/7 Wall St.",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONG81a1EwWmtaeXZhZlFPTTNHZDZxOF9RaVlQMVhnbW9MNzJ4MHRsb2dBcGJlaFl0ZVJlWGp0bGpoTFlSdkplTXBISTlhUmlDTFFJX1A5WXFid1RncjJ4SWZFVW40YU9RNE1qUWUyYnpldWNPamVhWjdLZmZsTlh0ai1fUUpJai1KQ1dKSktXZ2NGdDRNTVVieklkbUV4bEVUOVJCODFBMjdQZnJuOEZMRk1fRGY3dUR1VkFvNnNhNWJmVEoyRGkxbWZRcHVfWEtvallqejk3T3M4OE5n?oc=5",
-        "publishedAt": "2026-12-28T17:33:00.000Z",
+        "title": "Bond ETFs Head for First Losing Year Since 2022 - ETF.com",
+        "source": "ETF.com",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWlYd2xvV3ZtakQzNU93SjYzUHdKZjVhSk8yZDJ5Wks3ekZZSGk3SHhmMk05T1k4NTRqV2xjYWVOa2RfV3JlMXFXSXpocXYzRzVPbEtvTFZocm5hMF8zOGVJT3Q4cExZOHhKQlBiUWh6UXd5eG8yVjVpeUlkNUE1TA?oc=5",
+        "publishedAt": "2026-12-28T18:03:00.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "Vanguard Total Bond Market (BND) ETF Price and Holdings - Business Insider",
+        "source": "Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU2p0MFZQWng1dU9PZEMtbnZpUmt2NzVvcEhGUUYtb1pBaUR0bXVwM3FQWE41a3RuU2k2R0h0dnNVellvbkJCY3lkUFY4eEhtTkxKVUFHUkFNY3ZmMXlfcXI4LXVJTDcxTE16dTZQOVlBT3VHX1NnaUllbjhmdHBSSTU0UWRRRjFiZ0stenBrTGszSXg0azZ4TE01Q1FqSE1uRE5FcEVRd0lmUQ?oc=5",
+        "publishedAt": "2026-12-12T21:05:51.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "Should You Sell BND Before December 31? - Trefis",
+        "source": "Trefis",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWW50UGdOb1B3V1lFSVJlWUpNQ3pUbzFndHBrM1RRNm5qY0Fjc1Y1MS1EajBHck5WWWlkcmtDSUJhTE5qd3Rub3dJT3NIRGdMeWVIcld2anM0ZzJtazZtTzBwaW5ncjlETzhFaDlncXhBX0ttMVZ2MlNwWGZOWUNWZXhqcnJaOXBUZ185VDRIUXplRWlsRTIwTDV0cDUyQWs?oc=5",
+        "publishedAt": "2026-12-24T12:49:17.000Z",
         "sentiment": 0,
         "method": "lexicon"
       }
@@ -42330,8 +42330,8 @@
         "method": "lexicon"
       },
       {
-        "title": "How Much of Your Retirement Portfolio Should Be Gold and Precious Metals? - U.S. News - Money",
-        "source": "U.S. News - Money",
+        "title": "How Much of Your Retirement Portfolio Should Be Gold and Precious Metals? - US News Money",
+        "source": "US News Money",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1VicVptSWRic0tucnJUMG1acHFrV3FNclE0TVNlWm9YX2ZQNV9IcEkyZG1xQW1HVWFYUFpIc0UyZmpYQWFicjBjd3JGR2hNSlhPNDU1R3FNNjh6R0ROeHN5aEJsX1JPTUl0Z1VOS2RXMlBHRnRuUkpWd0dZQXBPSExycGhpaGl0Y2cyd3lOMGlWYXVDSlMycGhWdWdtRndxTWVqNzU0RWxneE5HcXZCSk0xVVU5R28yN0dtbnZLOGI?oc=5",
         "publishedAt": "2026-09-17T07:00:00.000Z",
         "sentiment": 0,
@@ -42348,10 +42348,10 @@
     ],
     "IAU": [
       {
-        "title": "iShares Gold Trust (IAU.SN) stock price, news, quote and history - Yahoo Finance UK",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jZnVkT2FteFpLbXdYa01DeXNxUGI0OGRyRUpaN3RpM0xVRW0teEg5NGxzY2w5ZEcyR0w4VDdYZmNtQjJQMkhtWVozRnRFWWx4UFJIVmhDbkczYlc4SHhTdE1adw?oc=5",
-        "publishedAt": "2026-12-28T20:24:45.000Z",
+        "title": "iShares Gold Trust (IAU) - Yahoo! Finance Canada",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVElJZ3A1VWlGN2VYQ2xZa294eHFfNDVwbm55anhtNzkydThLNFE2TGJwXzBOUUMyU1NoU1kybVZyWWVVU3NaRlRlZ3pDeVZrS01qbUtEYkRyZUVLNzdLczRBcklZeFRmZEp5aGtHcUVzLWZXNVVOZEU4aEZLUlp4NXJISENMUlBSU2ExQ01sSks?oc=5",
+        "publishedAt": "2027-01-01T04:04:17.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
@@ -42364,6 +42364,22 @@
         "method": "lexicon"
       },
       {
+        "title": "iShares Gold Trust (IAU.SN) stock price, news, quote and history - Yahoo Finance UK",
+        "source": "Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jZnVkT2FteFpLbXdYa01DeXNxUGI0OGRyRUpaN3RpM0xVRW0teEg5NGxzY2w5ZEcyR0w4VDdYZmNtQjJQMkhtWVozRnRFWWx4UFJIVmhDbkczYlc4SHhTdE1adw?oc=5",
+        "publishedAt": "2026-12-28T20:24:45.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "IAU Breaks Above $65.13 Resistance - Stock Traders Daily",
+        "source": "Stock Traders Daily",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWi14TEoyNlBLWGkxaXJqZHduaVh4ZEFCX3Fpa3V1QUxpQnU3Y2ltR05CYmF2aVBPSmw4bU83MTQyUk9fYWMwU0NxN3ZnNjJoOG44RDhrN01pUU9aUUdHQnNoRV9LTm9lOWx6UU0zaWV1VXRfQ215U0hJSU4tVGlMQjlVTWR3bXNuM3hrMFZBNjQ0eldQQU50RmhKMFhST1Y1ZVRFaUZzSjdHWVB3QTdtOUNFRGtwZ1Bod2tmTw?oc=5",
+        "publishedAt": "2027-01-01T16:48:03.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
         "title": "Which Gold ETF Is the Better Buy: iShares' IAU or State Street's GLD? - Nasdaq",
         "source": "Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHhtcjl5VTcyX3JKZUJfTkFhRm04bmVzbEZPVXR4M25NcE00c0xuZWpQdC1uQ2FKVzYxWFdqTDEydXJPWWlmRHpVTlpiaWJnMFlFNVNTWXc4RGZvRTVJcy1Bbjh3VXItM05zSldrNTVkN1ZUVjk3b3pZaWk3TTBhQ0FWbXJzeHdMc25fRGFfRlN6UkRM?oc=5",
@@ -42372,26 +42388,10 @@
         "method": "lexicon"
       },
       {
-        "title": "Here's How Much $100 Invested In iShares Gold Trust Shares 20 Years Ago Would Be Worth Today - Webull",
-        "source": "Webull",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41REdUX0M3U3AyOFF5Nlo5MFE0TjFVSVl2UEYxZkN2VE9zWVJYWGZmNWJRQkgwQzU3TzZQLWxYZG1ZWDdtckJzaDl5MnV1QUdQSjUxX2dLZko?oc=5",
-        "publishedAt": "2026-12-04T08:00:00.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "Which Gold ETF Is the Better Buy: iShares’ Gold Trust IAU or Sprott’s Gold Miners SGDM? - The Motley Fool",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV0wxdHVLNDAxRlM5a2luVEdjOFNCeGR3MUtEUmRVajlWaG5tVENDNk00eHMyOFRIeTFvQjRYR1JDTnVKSW12TGpPaDFhck1qWFV0ZnRTelR3T3ZFMGhaN3hmWUpsdThIMmh0OFpkQTROSEI4NzNLOTdnVFhjSE5TMlJoRnFLNlRvOUlPSkg3dTBfQ2w0bGpsYWt4djRiRDd6NHNLRUh4aGR5ekJybTJWeHppLUhMUmxGaW5sR0J2N0Q2M3dTRFpSRG41OA?oc=5",
-        "publishedAt": "2026-11-11T08:00:00.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "Here's How Much $100 Invested In iShares Gold Trust Shares 20 Years Ago Would Be Worth Today - Benzinga",
-        "source": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOamROZHZMbk41NEt5T0pfT25kYkpyQmY0N0d3U3h0RE1vdHRuMWxJbkQ4bTBFTzU4b19sZEtQdWtlSGJZVmdEWkRldmtCbjlHUUJ6eXlrMUE0NzVUajJ6Tno2Q1BHWTdFT2p5T000VlRLYkNPbWVrdG0tb2FITlktMzVCbDVOTVAxeDEtNmxIeXU3N3R6THlKLVJuQ2xzenVJbWdLZ3o1RzdXc2QxZDJFazNfUmFXbFNGU1BqM2hSdkt4VHc5MXMxcmVla2dtdw?oc=5",
-        "publishedAt": "2026-12-04T08:00:00.000Z",
+        "title": "iShares Gold Trust (IAU) Stock Price & News - Syfe",
+        "source": "Syfe",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KdldxbjJMZmRHZVhRS1d5T2pOZEhLWEdwUVdhX1dGTUM4RzlHOG4zY2hZeUMxbUVvTXVBbjk2TFJhSWFDbkFCODFn?oc=5",
+        "publishedAt": "2026-12-31T20:35:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       }
@@ -42406,19 +42406,19 @@
         "method": "lexicon"
       },
       {
-        "title": "Vanguard Real Estate ETF or Treasuries? You’re Losing Hefty Sums if You Make the Wrong Choice - Yahoo Finance",
+        "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared - Yahoo Finance",
         "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1h5a1RvZk8zdFR6NlpISXpCemFwcW5UZGhheFVfcGxNWHc5NUFhb28yZXBqOGVQV3ZqUno3aG1CZEZnUW1pYmJNczd0aE5RSElaNkRFdHB5NjNQc3R3RV9WS0w4U2taN3hVZTQ2Y3pCYU9ZelRzTjVLU3pVV1E4MWF6NXZORXZpNVNpbElhZG9KeHJBekxnZEJsNjZpVFZwaVE?oc=5",
-        "publishedAt": "2026-06-03T07:00:00.000Z",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXJTOTMzUmhYYWNyLWEtb25KZ3oxZUp2THlTQURTbzNGbjNXbXVheS1WaGxWak16NEliYjFnTFVfSHRxZDVxcWgyUzNTekdFOEVFdTZVNXlRSzctdWxkYVFDZ09DOGFlX3VFUGFSMTdkZkM3bl9qd2o4amxTTXJSSkRTel9QS25ISFpiSEVzRFNTQ3lxYUE?oc=5",
+        "publishedAt": "2026-12-29T23:09:05.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
       {
-        "title": "Why REIT ETFs Are Surprisingly Easy To Beat - Seeking Alpha",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3l5Zzh6Mm5ZcE4xaFRxU0tMMU9jRExpZDlmSFhsUkk4cXBGempfTUdGZmE4ckY5Y1hkbFdkZ3Rub3pEX001TTRiMFJxWWhrMERNZlVaSlZ5azBRTUtKUGY0bDdpeEd1QzkxVG55MUp6OWtHb3JQckswekpmRjQ1bHRLcXJwLXVBUkJ3MA?oc=5",
-        "publishedAt": "2026-12-26T12:15:00.000Z",
-        "sentiment": 0.3333333333333333,
+        "title": "Vanguard Real Estate ETF (VNQ) ETF Price and Holdings - Business Insider",
+        "source": "Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEhPelZ3OVBBZ0s3QTlOdTY3Y3R3Ujc2WksxdXNUa21jNjNsY0VTbWd0bmhIQjFxT2piUnYzeDNrOUJDNDN6eTFUZEJrVFd4SDJEWUVhcDhMTFpKdFlpSHFfTXhyeUxmdkMzQzlRMWpWLUc0MDRYRUtWOTNBcVhodDdISVd1bkR5Z0IwN3plQk9ibjhncFNLWG1rNlV2cnFmWGc?oc=5",
+        "publishedAt": "2026-12-07T22:30:15.000Z",
+        "sentiment": 0,
         "method": "lexicon"
       },
       {
@@ -42430,18 +42430,18 @@
         "method": "lexicon"
       },
       {
-        "title": "Vanguard Real Estate ETF: What Investors Should Watch as 2026 Closes - kalkine.ca",
-        "source": "kalkine.ca",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjJCNDNLZTM1VlhGZXl3bVdrbkF2RGJBTm5VUElVZkQtOWdBVGJMNVZCUkU5dDNYQlNzRzZxUHUzNGZTVVNhU19sdmZIaFo5NExkUUFIOGFhLWw4YnpWa1A2ellvNWlwUkhxLU5QSDJiZnlIYzRtcWJZazFkZm9iSElNQkdIeGZiZWZVY19QTUZQZ0xjWWw1Q0ZDSXREcFZBLW04RmRzTHY0amg3TW9Sa25mdw?oc=5",
-        "publishedAt": "2026-12-30T15:08:00.000Z",
+        "title": "VNQ: The REIT Bloodbath Is Here (NYSEARCA:VNQ) - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Nakk3bHp6ejA0TXk1Q3c3VW1NckFvZlBLQkpkOUVVMUF5Wks0VjlGMXVsM1pnX3ZKaWdjMWhVTEdxbl9uNXA0emk2Y1NDaXNGYmI4ek50eFhydHE5b1JBdlhxZ1BRS1BWRmQzYmhUYUFNdWpxc1pYbXpCZw?oc=5",
+        "publishedAt": "2026-09-28T07:00:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       },
       {
-        "title": "Which U.S. Real Estate ETF Is the Better Buy: Vanguard's VNQ or State Street's RWR? - The Motley Fool",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX0dUOU1PRHdoOW1Vbmhlb25zMG1LeWZVd2NSUkd1QlU0VWFDX2hzZmIzNU5TbXBCWHpOekpOYm5CZEhOVWNQMkg0Z281WV9YdHdUVkc5LTdEYk5Cd1ZCbkU3MU9uNlVJWm92dWlNanpRcVFvSHVNUGZZVUJpU0xUWUtSd0txY09Ecy1GYWJ4S3NjYVExcGxXN2ZkbHRPTWRDcGZhTWdHT2Qwc1Y1TmZUV3lTRzg2ZDVJcTdselhrYm9vVzBtcmc?oc=5",
-        "publishedAt": "2026-08-15T07:00:00.000Z",
+        "title": "Vanguard Real Estate ETF or Treasuries? You're Losing Hefty Sums if You Make the Wrong Choice - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdjZVMXYxNmd3WktwNmZ3QzVYRFhSRXI4Q29yRVdNOVJPRVhMVmozLVNjT1hlc1hsbUNVTElYcGJwTlpPSXMyajVBZlcyY19jOHFOSkplVDJTRXU3aXBCOGNRRHBKR1JncFhlczRzYldQZlBuaHZqZDhTZjh4eE8tUVJqQ0F2RjZLMXU3WWUyOS1GNUVnUW50LW42Y1huS1Z4WkVEZ1BVMnIxdHV0dnJGcXd5alV1azdFR2N1ckh0eDdlUmI3R0VxaGIyYWFBQ0E3?oc=5",
+        "publishedAt": "2026-06-03T07:00:00.000Z",
         "sentiment": 0,
         "method": "lexicon"
       }
@@ -42464,6 +42464,14 @@
         "method": "lexicon"
       },
       {
+        "title": "401(k) private equity investing: Things to consider - Chase Bank",
+        "source": "Chase Bank",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYkQ2U2p5X0tIbjlzZThBX3VQT3RGNVpQTlliSmxMRTZUbzd4RVN6bTZKZnFueHc3ZS1Wb0w2Y3NldG54YTA2QVE1YURjN0pqc2NZQ3J6Yl84NlppOFdSTnlNUUczRTJPMUE1M3BpWEpvbVZrU3NHYklpSTU0MTlNbDdEUV9GTElsdkdBcUZaOTBRU2dZbGVXRjRkSm1NNWZCMkE5b29QTmlVUkhaOXZtVTlBMndFanNnVTJuUFRR?oc=5",
+        "publishedAt": "2026-11-24T08:00:00.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
         "title": "Ex-Florence employee admits to $488K cash grab of city funds: Feds - FOX19 | Cincinnati",
         "source": "FOX19 | Cincinnati",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2ZVZFJBMjJJbWxGYmN2UzZ6cXVFbDgydTNpNnVGdnBYbjU3X2prTUpOejJocDlIeDVzZE5lSjkwdmhQQmc5ci12WkVJV1VlcW15eUJDRmYxMHA4UWdLYlM1UkNOeGlha0puY2J2NWx6UUVUZng1QTg3REZOb1AzdVdFWVdoamo2WU9Tc2c2TERqN2J6VHFV0gGrAUFVX3lxTE16cDk2dHkwcmlQQTd2RlNKemVTb0hDZ0t1VkhIZlpIeUpQOE4xbXNmdmtxMTBGYU9sN1ZURzEwRVRQQ1AtZllMRjNEamRvM0xMVFN2NXVXUUhJN1J4VlJCTHA1ZldEX3o1bkxZUU0zT0Z3YW1QR0hGNWVlRU0weS1ENktweE5Ja3RibWJJUDQ0YlpWZVl3UF8xdzRxU1VocGNCdy1qcWxOYV9jcw?oc=5",
@@ -42472,27 +42480,19 @@
         "method": "lexicon"
       },
       {
-        "title": "9 of the Best-Performing 401(k) Funds | Investing - U.S. News - Money",
-        "source": "U.S. News - Money",
+        "title": "K-Shaped Economy | Definition, Examples, & Data - Britannica",
+        "source": "Britannica",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43ZG9UTGlibUZkNFJWVWxSVkVzX2M3RWpZRkFka0tTN1VuY2Y1TUp0aU1oZWZhalhQWDV5Q1dUZmRJV2MzU2tTbnpRVEhzN2ZodV9LakdxaWtsZTZhMmc?oc=5",
+        "publishedAt": "2026-11-19T08:00:00.000Z",
+        "sentiment": 0,
+        "method": "lexicon"
+      },
+      {
+        "title": "9 of the Best-Performing 401(k) Funds | Investing - US News Money",
+        "source": "US News Money",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LMHF1cnhqcGFxZUplNmMzdG1hN1l5bUQ3X2F4QWUwUmg0X29IbW9wc0dzZlNiQ0NwcjRtSWI1OEhGbzcyZjZOZEFGUWYyNy1XY1JwOHc4OFpXX0k0ZmtkNFZKMENwcldSWWhRNE5BUHRPcUJIUzJOV25nYw?oc=5",
         "publishedAt": "2026-11-12T08:00:00.000Z",
         "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "6 Best Short-Term Investments for 2026 - NerdWallet",
-        "source": "NerdWallet",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZnJHSHFGMVF6NnBvUHN2ZkdfRnlnRlB0X09tVC0wTjNBanFyaE9BelFjRVZRWTF6RF9NMGhCeHhpLS1GQzduVnduMGdOQVcxS013NWgtTkJabmd2NTdFMWVrdWRsUWlRc0h3YnExTVNkeEhsZndPMzE5dVU5dG8?oc=5",
-        "publishedAt": "2026-12-09T08:00:00.000Z",
-        "sentiment": 0,
-        "method": "lexicon"
-      },
-      {
-        "title": "Trump’s Budget Request Cuts Programs That Help Ordinary Americans and Sinks That Money Toward War - Center for American Progress",
-        "source": "Center for American Progress",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0U3VnBMWlJvLVQ2Q0M1MXNVWHdqWHBBUmU5X0s4OGR6YVItWHhVVWcxaTVfYW5ETlVaV01FMUpCTW1JNVg4M0NtZE5tVFNtRVhzalJDVGFHSGh2TDRyRmFlT1Q4MlRqSHkyT1o2UXM5ckRTa2E2QXh4bm9WNEZYRmctcXc3ZjlzUnBVT1o3RVZhLTFLMHdaTVo4MDdSYnBYekF1ZkNBclNVUm5ZVW9ZUnBuNHI3UWYzZWZMNjZYbkhGSmc2RUptQ3EzaUFMQ1dkRXVOZQ?oc=5",
-        "publishedAt": "2026-04-07T07:00:00.000Z",
-        "sentiment": -0.5,
         "method": "lexicon"
       }
     ],
@@ -42538,11 +42538,11 @@
         "method": "lexicon"
       },
       {
-        "title": "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027? - TradingView",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzBHYlUwaUpJb19JNXRwcXdQY29DTWlKNWwxbEl6RFFGMU1LQUQwTmRwLWw1eUpoSVFFWmVYZEFnWGpRcGZSLXRTR3IwY1NaRU41aUFTVzYwTkhZMTc1RlFXOXFtaTZ4N2cwNXI2SVU5dTYtb25vOTd2UVBFeWN2djE4YlNLX3YxVUNaUlhHMzZBczQ5V3N5T2ZNWFQ2OEstV25uekJPQ21LNEZUdEt3YV9kaU9IWDh4MGJadUtHUno2dDJraW5EWl9Ja1hFYkRMejBEVjQydkdhR0xvUVZCdnF3?oc=5",
-        "publishedAt": "2026-12-25T15:55:49.000Z",
-        "sentiment": 0.3333333333333333,
+        "title": "Old Faithfuls Win the ETF Flows Race - The Daily Upside",
+        "source": "The Daily Upside",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjhRSzBMSUFySlFwOXZ3X3FKUUliOG1JNGZORHowdmZ5SzVuX25WQ0dxWjFDc1l4UDF1aElHd2lJdS1udnl1LVBpMlBkaHZNM2RvMmlBa09uTHUtcmtlSGdjUDFDTEVvT3pTQndPaWVsbS12ZmIxQW03TEljb21BV2Rva0lhYmczQUJWSlpLSXRJYnlJ?oc=5",
+        "publishedAt": "2026-12-28T05:01:00.000Z",
+        "sentiment": 0,
         "method": "lexicon"
       }
     ]
